@@ -1,0 +1,18 @@
+Cau 1: <Cau hoi cua cau 1>
+A. <Dap an A>
+B. <Dap an B>
+C. <Dap an c>
+D. <Dap an D>
+Cau 2: <Cau hoi cua cau 2>
+A. <Dap an A>
+B. <Dap an B>
+C. <Dap an c>
+D. <Dap an D>
+
+...........
+
+DAP AN
+1. A
+2. B,C
+3. B
+............

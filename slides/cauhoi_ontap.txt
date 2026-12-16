@@ -1,0 +1,1470 @@
+Cau 1: [Day 1 - Quiz Question 1] Công ty của bạn muốn mua một thiết bị phần cứng mạng để cắm kết nối 30 máy tính (PC) trong phòng ban. Loại thiết bị mạng nào là phù hợp nhất?
+A. Router (Bộ định tuyến)
+B. Firewall (Tường lửa)
+C. Switch (Bộ chuyển mạch)
+D. Server (Máy chủ)
+
+Cau 2: [Day 1 - Quiz Question 2] Bạn nhận được một tệp video từ iPhone của người bạn thông qua AirDrop. Trong giao dịch đó, chiếc iPhone của người bạn đóng vai trò gì?
+A. Server (Máy chủ)
+B. Client (Máy khách)
+C. Mạng cục bộ (Local Area Network - LAN)
+
+Cau 3: [Day 1 - Quiz Question 3] Máy tính hoặc điện thoại thông minh của bạn đóng vai trò gì khi bạn đang xem video bài giảng (ví dụ trên YouTube)?
+A. Server (Máy chủ)
+B. Thiết bị đầu cuối (End host)
+C. Client (Máy khách)
+
+Cau 4: [Day 1 - Quiz Question 4] Công ty của bạn muốn mua thiết bị phần cứng mạng để kết nối các mạng riêng biệt của công ty lại với nhau. Loại thiết bị mạng nào là phù hợp nhất?
+A. Firewall (Tường lửa)
+B. Host (Máy trạm/nút mạng)
+C. LAN (Mạng cục bộ)
+D. Router (Bộ định tuyến)
+
+Cau 5: [Day 1 - Quiz Question 5] Công ty của bạn muốn nâng cấp tường lửa mạng cũ đã sử dụng nhiều năm lên một thiết bị cung cấp các tính năng lọc nâng cao hơn. Họ nên mua loại tường lửa nào?
+A. Host-based firewall (Tường lửa trên máy trạm)
+B. Next-level firewall
+C. Next-generation firewall (Tường lửa thế hệ mới - NGFW)
+D. Top-layer firewall
+
+Cau 6: [Day 2 - Quiz Question 1] Bạn nối hai router đời cũ với nhau bằng một sợi cáp UTP, nhưng dữ liệu không thể gửi và nhận thành công giữa chúng. Nguyên nhân có thể là gì?
+A. Chúng được nối bằng cáp thẳng (straight-through cable).
+B. Chúng được nối bằng cáp chéo (crossover cable).
+C. Chúng đang hoạt động ở chế độ Auto MDI-X.
+
+Cau 7: [Day 2 - Quiz Question 2] Công ty bạn muốn kết nối các switch đặt ở hai tòa nhà riêng biệt cách nhau khoảng 150 mét và muốn tối ưu chi phí thấp nhất có thể. Nên dùng loại cáp nào?
+A. Cáp xoắn đôi không bọc chống nhiễu (UTP)
+B. Cáp quang đơn mode (Single-mode fiber)
+C. Cáp quang đa mode (Multimode fiber)
+
+Cau 8: [Day 2 - Quiz Question 3] Công ty bạn muốn kết nối hai văn phòng cách nhau khoảng 3 km và muốn tiết kiệm chi phí hết mức có thể. Nên dùng loại cáp nào?
+A. Cáp đồng UTP
+B. Cáp quang đơn mode (Single-mode fiber)
+C. Cáp quang đa mode (Multimode fiber)
+
+Cau 9: [Day 2 - Quiz Question 4] Một switch có nhãn ghi phía trên các cổng mạng như sau:
+"10/100/1000Base-T Ports (1 - 24) - Ports are Auto-MDIX"
+Điều gì sẽ xảy ra nếu bạn nối switch này với một switch giống hệt nó bằng cáp thẳng (straight-through cable)?
+A. Chúng sẽ hoạt động bình thường.
+B. Chúng sẽ hoạt động với tốc độ bị giảm.
+C. Chúng sẽ không thể giao tiếp với nhau.
+
+Cau 10: [Day 2 - Quiz Question 5] Công ty cần kết nối nhiều thiết bị đầu cuối (PC) tới một switch đặt trong tủ đấu dây trên cùng tầng văn phòng. Nên sử dụng loại cáp nào?
+A. Cáp đồng UTP
+B. Cáp quang đơn mode (Single-mode fiber)
+C. Cáp quang đa mode (Multimode fiber)
+
+Cau 11: [Day 3 - Quiz Question 1] Dữ liệu HTTP được gửi từ máy chủ web YouTube và hiển thị trên trình duyệt web của bạn. Đây là ví dụ của khái niệm nào?
+A. Tương tác tầng liền kề (Adjacent-layer interaction)
+B. Tương tác đồng tầng (Same-layer interaction)
+C. Đóng gói dữ liệu (Encapsulation)
+D. Giải đóng gói (De-encapsulation)
+
+Cau 12: [Day 3 - Quiz Question 2] Dữ liệu HTTP đã được đóng gói thêm 3 header riêng biệt và 1 trailer. Tên gọi phù hợp cho đơn vị dữ liệu (PDU) này là gì?
+A. Packet
+B. Segment
+C. Frame
+D. Data
+
+Cau 13: [Day 3 - Quiz Question 3] Những tầng nào của mô hình OSI liên quan trực tiếp và nhiều nhất tới công việc của một kỹ sư mạng (network engineer)?
+A. Transport – Network – Data Link – Physical
+B. Transport – Network – Data Link
+C. Chỉ tầng Network
+D. Application – Presentation – Session
+
+Cau 14: [Day 3 - Quiz Question 4] Tầng Link (Liên kết) trong mô hình TCP/IP tương đương với tầng hoặc các tầng nào của mô hình OSI?
+A. Transport – Network
+B. Network – Data Link
+C. Data Link
+D. Data Link – Physical
+
+Cau 15: [Day 3 - Quiz Question 5] Tầng nào trong mô hình OSI cung cấp giao tiếp đầu-cuối giữa máy chủ với máy chủ (host-to-host communications)?
+A. Application
+B. Network
+C. Transport
+D. Data Link
+
+Cau 16: [Day 4 - Quiz Question 1] Loại cáp nào được sử dụng để kết nối tới thiết bị Cisco thông qua cổng console RJ45?
+A. Cáp đảo (Rollover cable)
+B. Cáp chéo (Crossover cable)
+C. Cáp USB (USB cable)
+
+Cau 17: [Day 4 - Quiz Question 2] Bạn gõ lệnh enable để vào chế độ Privileged EXEC trên router Cisco, nhưng mật khẩu bạn nhập không được chấp nhận. Nguyên nhân có thể là gì?
+A. Lệnh service password-encryption đang được bật.
+B. Lệnh service password-encryption đang bị tắt.
+C. Phím Caps Lock đang bật.
+
+Cau 18: [Day 4 - Quiz Question 3] Phương pháp nào bảo mật nhất để bảo vệ quyền truy cập vào chế độ Privileged EXEC?
+A. Sử dụng lệnh enable secret
+B. Sử dụng lệnh enable password
+C. Sử dụng lệnh enable password kết hợp với service password-encryption
+
+Cau 19: [Day 4 - Quiz Question 4] Nếu cả hai lệnh enable password và enable secret đều được cấu hình trên thiết bị, điều gì sẽ xảy ra khi bạn dùng lệnh enable để vào chế độ Privileged EXEC?
+A. Bạn phải nhập mật khẩu enable password, rồi nhập tiếp enable secret.
+B. Bạn chỉ cần nhập mật khẩu của enable password.
+C. Bạn chỉ cần nhập mật khẩu của enable secret.
+
+Cau 20: [Day 4 - Quiz Question 5] Bạn nhập lệnh viết tắt conf t để vào chế độ cấu hình toàn cục (Global Configuration mode). Dạng đầy đủ của lệnh này là gì?
+A. configuration time
+B. configure terminal
+C. configuration terminal
+
+Cau 21: [Day 5 - Quiz Question 1] Trường nào trong khung Ethernet (Ethernet frame) giúp đồng bộ hóa xung nhịp đồng hồ (clock synchronization) cho thiết bị nhận?
+A. Preamble
+B. SFD (Start Frame Delimiter)
+C. Type
+D. FCS (Frame Check Sequence)
+
+Cau 22: [Day 5 - Quiz Question 2] Địa chỉ vật lý (địa chỉ MAC) của một thiết bị mạng có độ dài bao nhiêu?
+A. 32 byte
+B. 32 bit
+C. 48 byte
+D. 48 bit
+
+Cau 23: [Day 5 - Quiz Question 3] Phần OUI (Organizationally Unique Identifier) của địa chỉ MAC E8BA.7011.2874 là gì?
+A. E8BA
+B. E8BA.70
+C. 7011
+D. E8BA.7011
+
+Cau 24: [Day 5 - Quiz Question 4] Switch sử dụng trường nào trong khung Ethernet để học và điền vào bảng địa chỉ MAC (MAC address table)?
+A. Preamble
+B. Length
+C. Source MAC Address (Địa chỉ MAC nguồn)
+D. Destination MAC Address (Địa chỉ MAC đích)
+
+Cau 25: [Day 5 - Quiz Question 5] Loại frame nào sẽ bị switch đẩy tràn (flood) ra tất cả các cổng ngoại trừ cổng đã nhận vào?
+A. Unknown unicast (Unicast chưa biết đích)
+B. Known unicast (Unicast đã biết đích)
+C. Allcast
+
+Cau 26: [Day 6 - Quiz Question 1] Bạn gửi một gói tin ping kích thước 36 byte tới một máy tính khác và bắt gói tin (packet capture) để phân tích. Bạn thấy một chuỗi dài các byte 00000000 ở cuối phần payload của khung Ethernet. Làm thế nào giải thích các byte số 0 này?
+A. Các gói tin ping bản chất là một chuỗi số 0.
+B. Chúng là các byte đệm (padding bytes).
+C. Chúng là trường Ethernet FCS.
+
+Cau 27: [Day 6 - Quiz Question 2] Thông điệp nào dưới đây được gửi quảng bá (broadcast) tới tất cả các máy trạm (host) trong mạng cục bộ?
+A. ARP request (Yêu cầu ARP)
+B. ARP reply (Phản hồi ARP)
+C. ICMP echo request
+D. ICMP echo reply
+
+Cau 28: [Day 6 - Quiz Question 3] Những cột/trường nào xuất hiện trong kết quả lệnh show mac address-table trên switch Cisco?
+A. MAC Address, Ports
+B. VLAN, MAC Address, Ports
+C. VLAN, MAC Address, Type, Ports
+D. Internet Address, Physical Address, Type
+
+Cau 29: [Day 6 - Quiz Question 4] Switch sẽ đẩy tràn (flood) những loại khung (frame) nào ra tất cả các cổng ngoại trừ cổng đã nhận frame đó?
+A. Broadcast, unknown unicast
+B. Broadcast, known unicast
+C. Known unicast, unknown unicast
+D. Broadcast, unknown unicast, known unicast
+
+Cau 30: [Day 6 - Quiz Question 5] Lệnh nào được dùng trên switch Cisco để xóa tất cả các địa chỉ MAC động (dynamic) trên một cổng cụ thể khỏi bảng địa chỉ MAC?
+A. clear mac address-table interface interface-id
+B. clear mac-address-table dynamic interface interface-id
+C. clear mac-address table dynamic interface interface-id
+D. clear mac address-table dynamic interface interface-id
+
+Cau 31: [Day 7 - Quiz Question 1] Chuyển đổi địa chỉ IPv4 dạng nhị phân sau sang dạng thập phân chấm (dotted decimal):
+00111111 00111000 11100111 00010011
+A. 63.56.231.19
+B. 63.52.227.19
+C. 61.56.231.21
+D. 127.56.231.19
+
+Cau 32: [Day 7 - Quiz Question 2] Chuyển đổi địa chỉ IPv4 dạng nhị phân sau sang dạng thập phân chấm (dotted decimal):
+11110011 01111111 01100010 00000001
+A. 241.127.98.1
+B. 243.127.98.1
+C. 243.126.96.1
+D. 243.127.102.2
+
+Cau 33: [Day 7 - Quiz Question 3] Chuyển đổi địa chỉ IPv4 dạng nhị phân sau sang dạng thập phân chấm (dotted decimal):
+01101111 00000110 01011001 11000111
+A. 111.6.91.199
+B. 107.6.89.199
+C. 111.6.89.199
+D. 111.12.89.195
+
+Cau 34: [Day 7 - Quiz Question 4] Chuyển đổi địa chỉ IPv4 dạng nhị phân sau sang dạng thập phân chấm (dotted decimal):
+11001111 11000110 00101111 01001100
+A. 207.196.47.76
+B. 207.198.45.76
+C. 205.198.47.74
+D. 207.198.47.76
+
+Cau 35: [Day 7 - Quiz Question 5] Chuyển đổi địa chỉ IPv4 dạng nhị phân sau sang dạng thập phân chấm (dotted decimal):
+01100100 11001001 00100001 11111101
+A. 100.201.33.253
+B. 100.201.35.253
+C. 100.197.33.251
+D. 104.201.33.253
+
+Cau 36: [Day 7 - Quiz Question 6] Chuyển đổi địa chỉ IPv4 dạng thập phân sau sang dạng nhị phân:
+88.46.90.91
+A. 01011000 00101110 01011010 01011011
+B. 01011000 00101100 01011010 01011011
+C. 01010100 00101110 01011110 01011011
+D. 01011000 00101110 01011011 01011010
+
+Cau 37: [Day 7 - Quiz Question 7] Chuyển đổi địa chỉ IPv4 dạng thập phân sau sang dạng nhị phân:
+221.234.246.163
+A. 11011101 11101000 11110110 10100011
+B. 11011101 11101010 11110110 10100011
+C. 11011011 11101010 11110110 10100011
+D. 11011101 11101010 11110100 10100111
+
+Cau 38: [Day 7 - Quiz Question 8] Chuyển đổi địa chỉ IPv4 dạng thập phân sau sang dạng nhị phân:
+3.41.143.222
+A. 00000011 00101011 10001111 11011110
+B. 00000011 00101001 10001111 11011100
+C. 00000011 00101001 10001111 11011110
+D. 00000011 00101001 10011111 11011110
+
+Cau 39: [Day 7 - Quiz Question 9] Chuyển đổi địa chỉ IPv4 dạng thập phân sau sang dạng nhị phân:
+10.200.231.91
+A. 00001010 11001000 11100111 01011001
+B. 00001010 11001000 11100101 01011011
+C. 00001010 11000100 11100111 01011011
+D. 00001010 11001000 11100111 01011011
+
+Cau 40: [Day 7 - Quiz Question 10] Chuyển đổi địa chỉ IPv4 dạng thập phân sau sang dạng nhị phân:
+248.87.255.152
+A. 11111000 01010111 11111111 10011000
+B. 11111000 01010101 11111111 10011000
+C. 11110000 01010111 11111111 10011000
+D. 11111000 01010111 11111111 10010100
+
+Cau 41: [Day 8 - Quiz Question 1] PC1 có địa chỉ IP là 43.109.23.12/8. Hãy xác định: Địa chỉ mạng, số host tối đa, địa chỉ broadcast, địa chỉ khả dụng đầu tiên và cuối cùng của mạng này.
+A. Mạng: 43.0.0.0 | Host tối đa: 16,777,216 | Broadcast: 43.255.255.255 | Đầu: 43.0.0.1 | Cuối: 43.255.255.254
+B. Mạng: 43.0.0.0 | Host tối đa: 16,777,214 | Broadcast: 43.255.255.255 | Đầu: 43.0.0.1 | Cuối: 43.255.255.254
+C. Mạng: 43.109.0.0 | Host tối đa: 65,534 | Broadcast: 43.109.255.255 | Đầu: 43.109.0.1 | Cuối: 43.109.255.254
+D. Mạng: 43.0.0.0 | Host tối đa: 16,777,214 | Broadcast: 43.255.255.254 | Đầu: 43.0.0.1 | Cuối: 43.255.255.253
+
+Cau 42: [Day 8 - Quiz Question 2] PC4 có địa chỉ IP là 129.221.23.13/16. Hãy xác định: Địa chỉ mạng, số host tối đa, địa chỉ broadcast, địa chỉ khả dụng đầu tiên và cuối cùng của mạng này.
+A. Mạng: 129.221.0.0 | Host tối đa: 65,534 | Broadcast: 129.221.255.255 | Đầu: 129.221.0.1 | Cuối: 129.221.255.254
+B. Mạng: 129.221.0.0 | Host tối đa: 65,536 | Broadcast: 129.221.255.255 | Đầu: 129.221.0.1 | Cuối: 129.221.255.254
+C. Mạng: 129.221.23.0 | Host tối đa: 254 | Broadcast: 129.221.23.255 | Đầu: 129.221.23.1 | Cuối: 129.221.23.254
+D. Mạng: 129.0.0.0 | Host tối đa: 16,777,214 | Broadcast: 129.255.255.255 | Đầu: 129.0.0.1 | Cuối: 129.255.255.254
+
+Cau 43: [Day 8 - Quiz Question 3] PC8 có địa chỉ IP là 209.211.3.22/24. Hãy xác định: Địa chỉ mạng, số host tối đa, địa chỉ broadcast, địa chỉ khả dụng đầu tiên và cuối cùng của mạng này.
+A. Mạng: 209.211.3.0 | Host tối đa: 256 | Broadcast: 209.211.3.255 | Đầu: 209.211.3.1 | Cuối: 209.211.3.254
+B. Mạng: 209.211.0.0 | Host tối đa: 65,534 | Broadcast: 209.211.255.255 | Đầu: 209.211.0.1 | Cuối: 209.211.255.254
+C. Mạng: 209.211.3.0 | Host tối đa: 254 | Broadcast: 209.211.3.255 | Đầu: 209.211.3.1 | Cuối: 209.211.3.254
+D. Mạng: 209.211.3.0 | Host tối đa: 254 | Broadcast: 209.211.3.255 | Đầu: 209.211.3.0 | Cuối: 209.211.3.255
+
+Cau 44: [Day 8 - Quiz Question 4] PC5 có địa chỉ IP là 2.71.209.233/8. Hãy xác định: Địa chỉ mạng, số host tối đa, địa chỉ broadcast, địa chỉ khả dụng đầu tiên và cuối cùng của mạng này.
+A. Mạng: 2.71.0.0 | Host tối đa: 65,534 | Broadcast: 2.71.255.255 | Đầu: 2.71.0.1 | Cuối: 2.71.255.254
+B. Mạng: 2.0.0.0 | Host tối đa: 16,777,214 | Broadcast: 2.255.255.255 | Đầu: 2.0.0.0 | Cuối: 2.255.255.255
+C. Mạng: 2.0.0.0 | Host tối đa: 16,777,216 | Broadcast: 2.255.255.255 | Đầu: 2.0.0.1 | Cuối: 2.255.255.254
+D. Mạng: 2.0.0.0 | Host tối đa: 16,777,214 | Broadcast: 2.255.255.255 | Đầu: 2.0.0.1 | Cuối: 2.255.255.254
+
+Cau 45: [Day 8 - Quiz Question 5] PC6 có địa chỉ IP là 155.200.201.141/16. Hãy xác định: Địa chỉ mạng, số host tối đa, địa chỉ broadcast, địa chỉ khả dụng đầu tiên và cuối cùng của mạng này.
+A. Mạng: 155.200.201.0 | Host tối đa: 254 | Broadcast: 155.200.201.255 | Đầu: 155.200.201.1 | Cuối: 155.200.201.254
+B. Mạng: 155.200.0.0 | Host tối đa: 65,534 | Broadcast: 155.200.255.255 | Đầu: 155.200.0.1 | Cuối: 155.200.255.254
+C. Mạng: 155.200.0.0 | Host tối đa: 65,532 | Broadcast: 155.200.255.255 | Đầu: 155.200.0.2 | Cuối: 155.200.255.254
+D. Mạng: 155.200.0.0 | Host tối đa: 65,534 | Broadcast: 155.200.255.254 | Đầu: 155.200.0.1 | Cuối: 155.200.255.253
+
+Cau 46: [Day 9 - Quiz Question 1] Có sự không khớp chế độ song công (duplex mismatch) giữa cổng F0/1 của SW1 và cổng F0/1 của SW2 nối với nhau, và tính năng tự động đàm phán (autonegotiation) bị tắt. Kết quả sẽ là gì?
+A. Hiệu năng mạng được cải thiện
+B. Sẽ xảy ra xung đột (collisions)
+C. SW1 sẽ cảm nhận thiết lập duplex của SW2 và tự chỉnh cho khớp
+
+Cau 47: [Day 9 - Quiz Question 2] Cơ chế nào được sử dụng trên các cổng bán song công (half-duplex) để phát hiện và tránh xung đột?
+A. CSMA/CD
+B. CSMA/CA
+C. Autonegotiation
+D. Duplex Auto
+
+Cau 48: [Day 9 - Quiz Question 3] Lệnh nào hiển thị các bộ đếm lỗi (errors counters) khác nhau được phát hiện trên một cổng giao tiếp?
+A. show interfaces
+B. show ip interface brief
+C. show interfaces status
+D. show interfaces errors
+
+Cau 49: [Day 9 - Quiz Question 4] Những mục nào sau đây là ví dụ về các lỗi có thể xảy ra và được thống kê trên một cổng mạng?
+A. Runts, Giants, Broadcasts
+B. Shorts, Longs, Oversizes
+C. Packets, Bytes, Inputs, Outputs
+D. Runts, Giants, CRC
+
+Cau 50: [Day 9 - Quiz Question 5] SW1 đang cố tự động đàm phán (autonegotiate) tốc độ cổng với SW2, nhưng autonegotiation trên cổng của SW2 đã bị tắt. Cổng của SW2 được cấu hình cứng là tốc độ 100 Mbps và Full Duplex. Giả sử SW1 cảm nhận được tốc độ, SW1 sẽ sử dụng thiết lập tốc độ và duplex nào?
+A. Speed: 100 Mbps, Duplex: Full
+B. Speed: 100 Mbps, Duplex: Half
+C. Speed: 10 Mbps, Duplex: Full
+D. Speed: 10 Mbps, Duplex: Half
+
+Cau 51: [Day 10 - Quiz Question 1] Giá trị nhị phân cố định của trường đầu tiên (trường Version, dài 4 bit) trong IPv4 header là bao nhiêu?
+A. 0010
+B. 0110
+C. 0001
+D. 0100
+
+Cau 52: [Day 10 - Quiz Question 2] Trường nào trong IPv4 header sẽ khiến gói tin bị hủy bỏ (dropped) nếu có giá trị bằng 0?
+A. TTL (Time To Live)
+B. DSCP
+C. IHL
+D. ECN
+
+Cau 53: [Day 10 - Quiz Question 3] Lỗi trong phần dữ liệu được đóng gói (encapsulated data / payload) của gói tin IPv4 được phát hiện bằng cách nào?
+A. Trường IPv4 Header Checksum kiểm tra lỗi cho cả phần dữ liệu.
+B. Giao thức được đóng gói bên trong (như TCP, UDP) tự kiểm tra lỗi.
+C. Không thể phát hiện lỗi trong dữ liệu được đóng gói.
+
+Cau 54: [Day 10 - Quiz Question 4] Trường nào trong phần đầu IPv4 (IPv4 header) có độ dài thay đổi (variable length)?
+A. Options
+B. Header Checksum
+C. Total Length
+D. IHL
+
+Cau 55: [Day 10 - Quiz Question 5] Bit nào sẽ được đặt bằng 1 trên tất cả các mảnh (fragments) của gói tin IPv4 ngoại trừ mảnh cuối cùng?
+A. Bit Fragment Offset
+B. Bit More Fragments (MF)
+C. Bit Don't Fragment (DF)
+D. Bit Packet Fragment
+
+Cau 56: [Day 11 (Part 1) - Route Selection Practice (1)] Bảng định tuyến của R1 gồm:
+- C 192.168.1.0/24, G0/2 | L 192.168.1.1/32, G0/2
+- C 192.168.12.0/24, G0/1 | L 192.168.12.1/32, G0/1
+- C 192.168.13.0/24, G0/0 | L 192.168.13.1/32, G0/0
+R1 nhận PACKET 1 có IP đích 192.168.1.1. R1 sẽ xử lý thế nào?
+A. Chuyển tiếp gói tin ra cổng G0/2
+B. Nhận gói tin cho chính nó (Receive for myself)
+C. Chuyển tiếp gói tin ra cổng G0/0
+D. Hủy bỏ gói tin (Drop)
+
+Cau 57: [Day 11 (Part 1) - Route Selection Practice (2)] Dựa vào cùng bảng định tuyến của R1 ở câu trước (G0/2: 192.168.1.0/24, G0/1: 192.168.12.0/24, G0/0: 192.168.13.0/24), R1 nhận PACKET 2 có IP đích 192.168.13.3. R1 sẽ làm gì?
+A. Gửi tới đích qua cổng G0/0
+B. Gửi tới đích qua cổng G0/1
+C. Nhận gói tin cho chính nó
+D. Hủy bỏ gói tin (Drop)
+
+Cau 58: [Day 11 (Part 1) - Route Selection Practice (3)] Với cùng bảng định tuyến của R1 (G0/2: 192.168.1.0/24, G0/1: 192.168.12.0/24, G0/0: 192.168.13.0/24), R1 nhận PACKET 3 có IP đích 192.168.1.244. R1 sẽ làm gì?
+A. Gửi tới đích qua cổng G0/0
+B. Gửi tới đích qua cổng G0/1
+C. Gửi tới đích qua cổng G0/2
+D. Hủy bỏ gói tin (Drop)
+
+Cau 59: [Day 11 (Part 1) - Route Selection Practice (4)] Với cùng bảng định tuyến của R1 (G0/2: 192.168.1.0/24, G0/1: 192.168.12.0/24, G0/0: 192.168.13.0/24), R1 nhận PACKET 4 có IP đích 192.168.12.1. R1 sẽ làm gì?
+A. Gửi tới đích qua cổng G0/1
+B. Hủy bỏ gói tin (Drop)
+C. Gửi tới đích qua cổng G0/2
+D. Nhận gói tin cho chính nó (Receive for myself)
+
+Cau 60: [Day 11 (Part 1) - Route Selection Practice (5)] Với cùng bảng định tuyến của R1 (G0/2: 192.168.1.0/24, G0/1: 192.168.12.0/24, G0/0: 192.168.13.0/24, không có default route), R1 nhận PACKET 5 có IP đích 192.168.4.10. R1 sẽ làm gì?
+A. Flood gói tin ra tất cả các cổng G0/0, G0/1, G0/2
+B. Gửi ra cổng G0/0 để nhờ router khác tìm đường
+C. Hủy bỏ gói tin (Drop vì không có route phù hợp)
+D. Nhận gói tin cho chính nó
+
+Cau 61: [Day 11 (Part 1) - Quiz 1] Địa chỉ IP chính xác được cấu hình trên một cổng giao tiếp của router (ví dụ mục L 192.168.1.1/32 trong bảng định tuyến) sẽ xuất hiện trong bảng định tuyến dưới dạng loại tuyến (route) nào?
+A. Static
+B. Connected
+C. Local
+D. Dynamic
+
+Cau 62: [Day 11 (Part 1) - Quiz 2] Quan sát bảng định tuyến của R1:
+- C 192.168.1.0/24, G0/0 | L 192.168.1.1/32, G0/0
+- C 192.168.2.0/24, G0/1 | L 192.168.2.1/32, G0/1
+- C 192.168.3.0/24, G0/2 | L 192.168.3.25/32, G0/2
+R1 sẽ làm gì khi nhận một gói tin có đích là 192.168.3.25?
+A. Nó sẽ hủy bỏ gói tin.
+B. Nó sẽ nhận gói tin cho chính nó.
+C. Nó sẽ chuyển tiếp gói tin ra cổng G0/0.
+D. Nó sẽ chuyển tiếp gói tin ra cổng G0/2.
+
+Cau 63: [Day 11 (Part 1) - Quiz 3] Những phát biểu nào sau đây về hành vi của router và switch là ĐÚNG? (Chọn 2 đáp án)
+A. Router đẩy tràn (flood) các gói tin có đích chưa biết.
+B. Switch đẩy tràn (flood) các khung tin (frame) có đích chưa biết.
+C. Router hủy bỏ (drop) các gói tin có đích chưa biết.
+D. Switch hủy bỏ (drop) các khung tin có đích chưa biết.
+
+Cau 64: [Day 11 (Part 1) - Quiz 4] Hai loại tuyến (route) nào được tự động thêm vào bảng định tuyến khi bạn cấu hình địa chỉ IP lên một cổng router và bật cổng đó lên (no shutdown)?
+A. C, L
+B. C, S
+C. L, S
+D. L, D
+
+Cau 65: [Day 11 (Part 1) - Quiz 5] Quan sát bảng định tuyến của R1:
+- C 10.0.0.0/24, G0/0 | L 10.0.0.1/32, G0/0
+- C 10.0.2.0/24, G0/1 | L 10.0.2.23/32, G0/1
+- C 10.0.1.0/24, G0/2 | L 10.0.1.23/32, G0/2
+Nếu R1 nhận gói tin có đích là 10.0.1.23, có bao nhiêu tuyến khớp với đích đó và tuyến nào cụ thể nhất?
+A. 1 tuyến khớp: 10.0.1.0/24
+B. 1 tuyến khớp: 10.0.1.23/32
+C. 2 tuyến khớp: 10.0.1.0/24 và 10.0.1.23/32. Cụ thể nhất: 10.0.1.23/32.
+D. 2 tuyến khớp: 10.0.1.0/24 và 10.0.1.23/32. Cụ thể nhất: 10.0.1.0/24.
+
+Cau 66: [Day 11 (Part 2) - Quiz 1] Lệnh nào sau đây cấu hình tuyến đường mặc định (default route) trên router Cisco?
+A. R1(config)# ip route 0.0.0.0 0.0.0.0 10.1.1.255
+B. R1(config)# ip route 0.0.0.0/0 10.1.1.254
+C. R1(config)# ip route 0.0.0.0 255.255.255.255 10.1.1.255
+D. R1(config)# ip route 0.0.0.0/32 10.1.1.255
+
+Cau 67: [Day 11 (Part 2) - Quiz 2] Quan sát bảng định tuyến của R1:
+- S* 0.0.0.0/0 [1/0] via 203.0.113.2
+- S 10.0.0.0/8 [1/0] via 192.168.12.2
+- S 172.16.0.0/16 [1/0] via 192.168.13.3
+- C 192.168.12.0/24 is directly connected, GigabitEthernet0/1
+- C 192.168.13.0/24 is directly connected, GigabitEthernet0/0
+- C 203.0.113.0/24 is directly connected, GigabitEthernet0/2
+R1 sẽ dùng cổng giao tiếp nào để chuyển tiếp các gói tin có đích 8.8.8.8?
+A. GigabitEthernet0/0
+B. GigabitEthernet0/1
+C. GigabitEthernet0/2
+D. Nó sẽ hủy bỏ gói tin.
+
+Cau 68: [Day 11 (Part 2) - Quiz 3] Cho sơ đồ mạng: PC1 (.10) — [192.168.1.0/24] — (G0/2 .1) R1. Từ R1 có 2 nhánh:
+- Nhánh trên: R1 (G0/0 .1) — [192.168.13.0/24] — (.3 G0/0) R3 (G0/1 .3) — [192.168.34.0/24] — (.4 G0/1) R4
+- Nhánh dưới: R1 (G0/1 .1) — [192.168.12.0/24] — (.2 G0/0) R2 (G0/1 .2) — [192.168.24.0/24] — (.4 G0/0) R4
+- Đầu cuối bên phải: R4 (G0/2 .4) — [192.168.4.0/24] — PC4 (.10).
+Để PC1 và PC4 giao tiếp hai chiều qua tuyến nhánh dưới (R1 ↔ R2 ↔ R4), bảng định tuyến tĩnh còn thiếu trên R1, R2 và R4 cần điền như thế nào?
+A. R1: đích 192.168.4.0/24 via 192.168.12.2 | R2: đích 192.168.1.0/24 via 192.168.12.1 và 192.168.4.0/24 via 192.168.24.4 | R4: đích 192.168.1.0/24 via 192.168.24.2
+B. R1: đích 192.168.4.0/24 via 192.168.12.1 | R2: đích 192.168.1.0/24 via 192.168.12.2 và 192.168.4.0/24 via 192.168.24.2 | R4: đích 192.168.1.0/24 via 192.168.24.4
+C. R1: đích 192.168.4.0/24 via 192.168.24.4 | R2: đích 192.168.1.0/24 via 192.168.1.1 và 192.168.4.0/24 via 192.168.4.4 | R4: đích 192.168.1.0/24 via 192.168.12.1
+D. R1: đích 192.168.1.0/24 via 192.168.12.2 | R2: đích 192.168.1.0/24 via 192.168.24.4 và 192.168.4.0/24 via 192.168.12.1 | R4: đích 192.168.4.0/24 via 192.168.24.2
+
+Cau 69: [Day 11 (Part 2) - Quiz 4] Quan sát mục định tuyến tĩnh sau trong bảng định tuyến của R1:
+S 172.20.0.0/16 is directly connected, GigabitEthernet0/1
+Lệnh nào đã được dùng để cấu hình tuyến này?
+A. R1(config)# ip route 172.20.0.0 255.255.255.0 g0/1
+B. R1(config)# interface g0/1 rồi ip address 172.20.0.0 255.255.0.0
+C. R1(config)# ip route 172.20.0.0 255.255.255.0 g0/1 172.20.0.1
+D. R1(config)# ip route 172.20.0.0 255.255.0.0 g0/1
+
+Cau 70: [Day 11 (Part 2) - Quiz 5] Quan sát sơ đồ mạng gồm 6 mạng con (192.168.1.0/24, 192.168.4.0/24, 192.168.12.0/24, 192.168.13.0/24, 192.168.24.0/24, 192.168.34.0/24), trong đó R3 kết nối trực tiếp với hai mạng 192.168.13.0/24 và 192.168.34.0/24. Bạn cần cấu hình bao nhiêu tuyến tĩnh (static routes) trên R3 để nó biết tất cả các mạng đích còn lại trên sơ đồ?
+A. 1 tuyến
+B. 2 tuyến
+C. 3 tuyến
+D. 4 tuyến
+
+Cau 71: [Day 12 - Quiz Question 1] Cho sơ đồ mạng (tuyến đi qua PC1 ↔ SW1 ↔ R1 ↔ R2 ↔ R4 ↔ SW4 ↔ PC4):
+- PC1 (IP 192.168.1.1, MAC 1111) nối SW1 nối R1 Gi0/2 (IP 192.168.1.254, MAC aaaa)
+- R1 Gi0/0 (IP 192.168.12.1, MAC bbbb) nối R2 Gi0/0 (IP 192.168.12.2, MAC cccc)
+- R2 Gi0/1 (IP 192.168.24.2, MAC dddd) nối R4 Gi0/1 (IP 192.168.24.4, MAC eeee)
+- R4 Gi0/2 (IP 192.168.4.254, MAC fffe) nối SW4 nối PC4 (IP 192.168.4.1, MAC 4444)
+PC4 gửi một gói tin tới PC1. Địa chỉ MAC đích (destination MAC) khi khung tin rời khỏi card mạng của PC4 là gì?
+A. 1111
+B. 4444
+C. fffe
+D. eeee
+
+Cau 72: [Day 12 - Quiz Question 2] Trong cùng sơ đồ mạng ở câu trên (PC4 [4444] ↔ SW4 ↔ [fffe] R4 [eeee] ↔ [dddd] R2 [cccc] ↔ [bbbb] R1 [aaaa] ↔ SW1 ↔ PC1 [1111]), PC4 gửi gói tin tới PC1. Địa chỉ MAC nguồn (source MAC) khi gói tin được nhận trên cổng Gi0/0 của R1 là gì?
+A. 4444
+B. cccc
+C. bbbb
+D. dddd
+
+Cau 73: [Day 12 - Quiz Question 3] Trong cùng sơ đồ mạng (PC4 [4444] ↔ SW4 ↔ [fffe] R4 [eeee] ↔ [dddd] R2 [cccc] ↔ [bbbb] R1 [aaaa] ↔ SW1 (Gi0/0↔R1, Gi0/1↔PC1) ↔ PC1 [1111]), PC4 gửi gói tin tới PC1. Địa chỉ MAC nguồn (source MAC) khi khung tin được gửi ra từ cổng Gi0/1 của SW1 là gì?
+A. aaaa
+B. 4444
+C. 1111
+D. bbbb
+
+Cau 74: [Day 12 - Quiz Question 4] Trong cùng sơ đồ mạng (PC4 IP 192.168.4.1 gửi gói tin tới PC1 IP 192.168.1.1), địa chỉ IP đích (destination IP) khi gói tin được gửi ra từ cổng Gi0/1 của R4 là gì?
+A. 192.168.24.2
+B. 192.168.12.1
+C. 192.168.1.254
+D. 192.168.1.1
+
+Cau 75: [Day 12 - Quiz Question 5] Trong cùng sơ đồ mạng (PC4 IP 192.168.4.1 gửi gói tin tới PC1 IP 192.168.1.1), địa chỉ IP nguồn (source IP) khi gói tin được nhận tại cổng Gi0/0 của R1 là gì?
+A. 192.168.12.2
+B. 192.168.4.254
+C. 192.168.4.1
+D. 192.168.24.4
+
+Cau 76: [Day 13 - CIDR Practice (Part A)] Trong thực hành CIDR, số lượng địa chỉ IP khả dụng cho host (áp dụng công thức 2^n - 2) lần lượt cho các mạng /25, /26, /27, /28 là bao nhiêu?
+A. 128, 64, 32, 16
+B. 126, 62, 30, 14
+C. 126, 64, 30, 16
+D. 62, 30, 14, 6
+
+Cau 77: [Day 13 - CIDR Practice (Part B)] Theo công thức 2^n - 2 trong bài giảng CIDR, số địa chỉ khả dụng lần lượt cho /29, /30, /31 và /32 là bao nhiêu?
+A. 8, 4, 2, 1
+B. 6, 2, 1, 0
+C. 6, 2, 0, -1 (không khả dụng theo chuẩn thường)
+D. 14, 6, 2, 0
+
+Cau 78: [Day 13 - Subnetting Practice] Bạn cần chia mạng 192.168.1.0/24 thành 4 mạng con bằng nhau, mỗi mạng con phải chứa được ít nhất 45 host. Độ dài prefix (subnet mask) nào phù hợp nhất?
+A. /25 (255.255.255.128)
+B. /26 (255.255.255.192)
+C. /27 (255.255.255.224)
+D. /28 (255.255.255.240)
+
+Cau 79: [Day 13 - Quiz] Khi chia mạng 192.168.1.0/24 thành 4 subnet /26, subnet đầu tiên (Subnet 1) là 192.168.1.0/26. Ba subnet còn lại (Subnet 2, 3, 4) lần lượt là gì?
+A. 192.168.1.64/26, 192.168.1.128/26, 192.168.1.192/26
+B. 192.168.1.63/26, 192.168.1.127/26, 192.168.1.191/26
+C. 192.168.1.32/26, 192.168.1.64/26, 192.168.1.96/26
+D. 192.168.1.65/26, 192.168.1.129/26, 192.168.1.193/26
+
+Cau 80: [Day 14 - Practice: Identify the subnet (1)] Host có địa chỉ 192.168.5.57/27 thuộc về mạng con (Subnet ID) nào?
+A. 192.168.5.0/27
+B. 192.168.5.32/27
+C. 192.168.5.48/27
+D. 192.168.5.64/27
+
+Cau 81: [Day 14 - Practice: Identify the subnet (2)] Host có địa chỉ 192.168.29.219/29 thuộc về mạng con (Subnet ID) nào?
+A. 192.168.29.208/29
+B. 192.168.29.212/29
+C. 192.168.29.216/29
+D. 192.168.29.224/29
+
+Cau 82: [Day 14 - Practice: Identify the subnet (3)] Host có địa chỉ 172.25.217.192/21 thuộc về mạng con (Subnet ID) nào?
+A. 172.25.208.0/21
+B. 172.25.216.0/21
+C. 172.25.217.0/21
+D. 172.25.216.192/21
+
+Cau 83: [Day 14 - Quiz Question 1] Bạn được cấp mạng 172.30.0.0/16. Công ty cần ít nhất 100 mạng con với tối thiểu 500 host mỗi mạng con. Bạn nên sử dụng độ dài prefix nào?
+A. /22
+B. /23
+C. /24
+D. /21
+
+Cau 84: [Day 14 - Quiz Question 2] Host có địa chỉ 172.21.111.201/20 thuộc về mạng con (Subnet ID) nào?
+A. 172.21.96.0/20
+B. 172.21.104.0/20
+C. 172.21.110.0/20
+D. 172.21.112.0/20
+
+Cau 85: [Day 14 - Quiz Question 3] Địa chỉ broadcast của mạng chứa host 192.168.91.78/26 là gì?
+A. 192.168.91.63/26
+B. 192.168.91.95/26
+C. 192.168.91.126/26
+D. 192.168.91.127/26
+
+Cau 86: [Day 14 - Quiz Question 4] Bạn chia mạng 172.16.0.0/16 thành 4 mạng con có kích thước bằng nhau. Địa chỉ mạng (network) và địa chỉ broadcast của mạng con thứ 2 lần lượt là gì?
+A. Network: 172.16.32.0/18 | Broadcast: 172.16.63.255
+B. Network: 172.16.64.0/18 | Broadcast: 172.16.127.255
+C. Network: 172.16.128.0/18 | Broadcast: 172.16.191.255
+D. Network: 172.16.64.0/18 | Broadcast: 172.16.128.0
+
+Cau 87: [Day 14 - Quiz Question 5] Bạn chia mạng 172.30.0.0/16 thành các mạng con có khả năng chứa ít nhất 1000 host mỗi mạng con. Bạn có thể tạo được bao nhiêu mạng con?
+A. 32 mạng con (/21)
+B. 64 mạng con (/22)
+C. 128 mạng con (/23)
+D. 16 mạng con (/20)
+
+Cau 88: [Day 15 - Class A Practice (1)] Bạn được cấp mạng 10.0.0.0/8 và phải tạo ít nhất 2000 mạng con cho các doanh nghiệp. Độ dài prefix cần dùng và số địa chỉ host khả dụng trên mỗi mạng con là bao nhiêu?
+A. Prefix: /18, Số host/mạng con: 16,382
+B. Prefix: /19, Số host/mạng con: 8,190
+C. Prefix: /20, Số host/mạng con: 4,094
+D. Prefix: /19, Số host/mạng con: 8,192
+
+Cau 89: [Day 15 - Class A Practice (2)] PC1 có địa chỉ IP 10.217.182.223/11. Thông tin mạng con chứa PC1 (Network, Broadcast, First usable, Last usable, Số host khả dụng) là gì?
+A. Net: 10.192.0.0 | Bcast: 10.223.255.255 | Đầu: 10.192.0.1 | Cuối: 10.223.255.254 | Host: 2,097,150
+B. Net: 10.208.0.0 | Bcast: 10.223.255.255 | Đầu: 10.208.0.1 | Cuối: 10.223.255.254 | Host: 1,048,574
+C. Net: 10.192.0.0 | Bcast: 10.255.255.255 | Đầu: 10.192.0.1 | Cuối: 10.255.255.254 | Host: 4,194,302
+D. Net: 10.192.0.0 | Bcast: 10.223.255.254 | Đầu: 10.192.0.1 | Cuối: 10.223.255.253 | Host: 2,097,150
+
+Cau 90: [Day 15 - VLSM Practice (1)] Sử dụng kỹ thuật VLSM để chia không gian 192.168.1.0/24 cho 5 phân đoạn mạng có nhu cầu:
+- Tokyo LAN A: 110 hosts | Toronto LAN B: 45 hosts | Toronto LAN A: 29 hosts | Tokyo LAN B: 8 hosts | Point-to-point: 2 hosts.
+Phương án phân bổ dải mạng con theo đúng thứ tự VLSM là gì?
+A. Tokyo A: 192.168.1.0/25 | Toronto B: 192.168.1.128/26 | Toronto A: 192.168.1.192/27 | Tokyo B: 192.168.1.224/28 | P2P: 192.168.1.240/30
+B. Tokyo A: 192.168.1.0/25 | Toronto B: 192.168.1.128/26 | Toronto A: 192.168.1.192/28 | Tokyo B: 192.168.1.208/28 | P2P: 192.168.1.224/30
+C. Tokyo A: 192.168.1.0/26 | Toronto B: 192.168.1.64/26 | Toronto A: 192.168.1.128/27 | Tokyo B: 192.168.1.160/28 | P2P: 192.168.1.176/30
+D. Tokyo A: 192.168.1.0/25 | Toronto B: 192.168.1.128/26 | Toronto A: 192.168.1.192/27 | Tokyo B: 192.168.1.224/29 | P2P: 192.168.1.232/30
+
+Cau 91: [Day 15 - VLSM Practice (2)] Trong bài toán VLSM ở câu trên (192.168.1.0/24 chia cho 5 vùng mạng), dải địa chỉ khả dụng (first usable – last usable) và broadcast của phân đoạn Point-to-point connection là gì?
+A. Khả dụng: 192.168.1.241 – 192.168.1.242 | Broadcast: 192.168.1.243
+B. Khả dụng: 192.168.1.233 – 192.168.1.234 | Broadcast: 192.168.1.235
+C. Khả dụng: 192.168.1.240 – 192.168.1.241 | Broadcast: 192.168.1.242
+D. Khả dụng: 192.168.1.249 – 192.168.1.250 | Broadcast: 192.168.1.251
+
+Cau 92: [Day 16 - Quiz Question 1] Quan sát mô tả sơ đồ mạng (không dùng VLAN, mặc định mọi cổng trên mỗi switch cùng 1 VLAN):
+- Có 2 router R1 (trái) và R2 (phải) nối trực tiếp với nhau qua 1 liên kết.
+- R1 còn nối với 2 switch ở hai nhánh riêng biệt: nhánh trên có 2 PC, nhánh dưới có 3 PC.
+- R2 ngoài liên kết tới R1 còn nối với 3 switch ở 3 nhánh riêng biệt: nhánh trên có 1 PC, nhánh dưới có 1 PC, nhánh phải có 3 PC.
+Có bao nhiêu miền quảng bá (broadcast domain) trong sơ đồ mạng này?
+A. 5
+B. 6
+C. 7
+D. 8
+
+Cau 93: [Day 16 - Quiz Question 2] Quan sát mô tả sơ đồ mạng có sử dụng VLAN:
+- Router bên trái nối với Switch 1 bằng 2 đường (hoặc 1 trunk cho 2 VLAN): Switch 1 có 1 PC thuộc VLAN10 và 1 PC thuộc VLAN20.
+- Router bên phải nối với Switch 2: Switch 2 có 2 PC thuộc VLAN30 và 1 PC thuộc VLAN40.
+- Hai router nối trực tiếp với nhau qua 1 liên kết điểm-điểm.
+Có bao nhiêu miền quảng bá (broadcast domain) trong sơ đồ mạng này?
+A. 3
+B. 4
+C. 5
+D. 6
+
+Cau 94: [Day 16 - Quiz Question 3] Điều gì xảy ra nếu bạn cố gắng gán một cổng switch (bằng lệnh switchport access vlan <id>) vào một VLAN chưa được tạo trên switch?
+A. Lệnh sẽ báo lỗi và thất bại.
+B. Switch sẽ tự động tạo VLAN đó.
+C. Cổng giao tiếp sẽ bị vô hiệu hóa cho đến khi bạn tự tạo VLAN.
+D. Tất cả mọi VLAN đều đã tồn tại sẵn theo mặc định.
+
+Cau 95: [Day 16 - Quiz Question 4] Cho sơ đồ mạng gồm 1 router R1 nối với 1 switch trung tâm (có 3 liên kết riêng cho VLAN10, VLAN20, VLAN30):
+- VLAN10 (Engineering): có 3 PC (trong đó có PC1) và 1 cổng lên R1.
+- VLAN20 (HR): có 2 PC (PC3 và 1 PC khác) và 1 cổng lên R1.
+- VLAN30 (Sales): có 3 PC (trong đó có PC2) và 1 cổng lên R1.
+Nếu PC3 gửi một thông điệp quảng bá (broadcast), có bao nhiêu thiết bị sẽ nhận được thông điệp đó (tính cả bản thân switch)?
+A. 2
+B. 3
+C. 4
+D. 9
+
+Cau 96: [Day 16 - Quiz Question 5] Bạn tạo thêm các VLAN 10, 20 và 30 trên một switch Cisco mới. Có tổng cộng bao nhiêu VLAN sẽ được hiển thị trong kết quả lệnh show vlan brief?
+A. 3
+B. 5
+C. 8
+D. 10
+
+Cau 97: [Day 17 - Quiz Question 1] Bạn muốn cấu hình SW1 gửi các frame thuộc VLAN 10 ở dạng không gắn thẻ (untagged) qua cổng trunk GigabitEthernet0/1. Lệnh nào phù hợp?
+A. encapsulation dot1q 10
+B. switchport trunk allowed vlan 10
+C. switchport trunk allowed vlan add 10
+D. switchport trunk native vlan 10
+
+Cau 98: [Day 17 - Quiz Question 2] Sau khi chỉnh sửa danh sách các VLAN được phép (allowed VLANs) trên một cổng trunk, bạn muốn khôi phục nó về trạng thái mặc định ban đầu (cho phép toàn bộ VLAN 1–4094). Lệnh nào thực hiện việc này?
+A. switchport trunk allowed vlan default
+B. switchport trunk allowed vlan all
+C. switchport trunk allowed vlan none
+D. switchport trunk allowed vlan 1,1002-1005
+
+Cau 99: [Day 17 - Quiz Question 3] Bạn thử cấu hình một cổng trên switch Cisco làm cổng trunk bằng lệnh switchport mode trunk, nhưng lệnh bị từ chối. Lệnh nào sau đây có thể khắc phục vấn đề này?
+A. switch port mode trunk
+B. switchport trunk encapsulation 802.1q
+C. switchport trunk encapsulation dot1q
+D. switchport trunk encapsulation auto
+
+Cau 100: [Day 17 - Quiz Question 4] Trường nào trong thẻ (tag) IEEE 802.1Q dùng để xác định VLAN ID của khung Ethernet?
+A. TPID
+B. VID
+C. PCP
+D. VLN
+
+Cau 101: [Day 17 - Quiz Question 5] Bạn đã cấu hình switchport trunk allowed vlan add 10 trên một cổng trunk, nhưng VLAN 10 không xuất hiện trong mục Vlans allowed and active in management domain của lệnh show interfaces trunk. Nguyên nhân có thể là gì?
+A. VLAN 10 chưa tồn tại trên switch.
+B. Lệnh trên không hợp lệ.
+C. Lệnh đúng phải là switchport trunk allowed vlan 10.
+D. VLAN 10 là VLAN dự phòng nên không thể sử dụng.
+
+Cau 102: [Day 18 - Quiz Question 1] HAI phương án nào sau đây hợp lệ để cấu hình Native VLAN trên router trong mô hình Router-on-a-Stick (ROAS)? (Chọn 2 đáp án, mỗi đáp án là một giải pháp hoàn chỉnh)
+A. R1(config-if)# encapsulation dot1q 112
+R1(config-if)# ip address 192.168.1.1 255.255.255.0
+B. R1(config-subif)# encapsulation dot1q 112 native
+R1(config-subif)# ip address 192.168.1.1 255.255.255.0
+C. R1(config-if)# ip address 192.168.1.1 255.255.255.0
+D. R1(config-subif)# switchport trunk native vlan 112
+R1(config-subif)# ip address 192.168.1.1 255.255.255.0
+
+Cau 103: [Day 18 - Quiz Question 2] Bạn tạo một SVI cho VLAN225 trên SW1, gán địa chỉ IP và bật lên bằng lệnh no shutdown, nhưng giao diện vẫn ở trạng thái down/down. HAI nguyên nhân nào sau đây có thể gây ra tình trạng này? (Chọn 2 đáp án)
+A. VLAN 225 chưa tồn tại trên switch.
+B. Bạn chưa nhập lệnh switchport mode trunk trên SVI của VLAN 225.
+C. Bạn chưa nhập lệnh switchport access vlan 225 trên SVI của VLAN 225.
+D. Không có cổng giao tiếp nào thuộc VLAN 225 đang ở trạng thái up/up.
+
+Cau 104: [Day 18 - Quiz Question 3] Lệnh nào được dùng để chuyển một cổng giao tiếp vật lý trên switch Layer 3 thành cổng định tuyến (routed port)?
+A. no switchport
+B. ip address ip-address subnet-mask
+C. ip routing
+D. switchport mode route
+
+Cau 105: [Day 19 - Quiz Question 1] SW1 và SW2 đều là các switch đời mới đang kết nối với nhau, và hai cổng nối giữa chúng đang hoạt động ở chế độ access. Tuy nhiên nguồn của SW2 bị hỏng nên bạn thay tạm SW2 bằng một switch dự phòng đời cũ. Bạn đã xóa sạch cấu hình (reset) switch cũ trước khi cắm vào SW1, nhưng khi kết nối lại thấy hình thành đường trunk giữa hai switch. Nguyên nhân có thể là gì?
+A. Các cổng trên switch đời cũ mặc định ở chế độ switchport mode trunk.
+B. Các cổng trên switch đời cũ mặc định ở chế độ switchport mode dynamic desirable.
+C. Cổng access là tính năng chỉ có trên các switch đời mới hơn.
+
+Cau 106: [Day 19 - Quiz Question 2] SW1 nối với SW2, và SW2 nối với SW3. Bạn muốn SW2 chuyển tiếp thông tin cơ sở dữ liệu VLAN của SW1 sang cho SW3, nhưng KHÔNG muốn SW2 đồng bộ hóa cơ sở dữ liệu VLAN của chính nó theo SW1. Bạn nên dùng lệnh nào trên SW2?
+A. vtp mode transparent
+B. vtp transparent mode
+C. vlan mode transparent
+D. vtp mode client
+
+Cau 107: [Day 19 - Quiz Question 3] Hai cách nào sau đây giúp đặt lại (reset) chỉ số VTP revision number của một switch về 0? (Chọn 2 đáp án, mỗi đáp án là một giải pháp hoàn chỉnh)
+A. Đổi tên miền VTP (VTP domain) sang một tên miền chưa được sử dụng.
+B. Chuyển switch sang chế độ VTP server.
+C. Chuyển switch sang chế độ VTP transparent.
+D. Sử dụng lệnh vtp reset.
+
+Cau 108: [Day 20 - Spanning Tree Quiz 1] Cho mạng gồm 4 switch kết nối vòng tròn với Bridge ID (Priority + MAC) như sau:
+- SW1: Pri 12289, MAC 014A.38F1.BA81
+- SW2: Pri 32769, MAC 193D.72DE.36E1
+- SW3: Pri 12289, MAC 014A.3821.2981
+- SW4: Pri 36865, MAC 83F1.2846.392F
+Switch nào sẽ được bầu làm Root Bridge?
+A. SW1
+B. SW2
+C. SW3
+D. SW4
+
+Cau 109: [Day 20 - Spanning Tree Quiz 2] Cho mạng gồm 4 switch với thông số:
+- SW1: Pri 16385, MAC 014A.38F1.BA81
+- SW2: Pri 32769, MAC 193D.72DE.36E1
+- SW3: Pri 12289, MAC 014A.3821.2981
+- SW4: Pri 4097, MAC 83F1.2846.392F
+Switch nào sẽ được bầu làm Root Bridge?
+A. SW1
+B. SW2
+C. SW3
+D. SW4
+
+Cau 110: [Day 20 - Spanning Tree Quiz 3] Cho mô hình 4 switch nối vòng bằng cáp GigabitEthernet (cost mỗi chặng = 4):
+- SW2 là Root Bridge (Pri 12289, MAC 193D.72DE.36E1).
+- SW1 (Pri 32769, MAC 014A.38F1.BA81), SW3 (Pri 32769, MAC 014A.3821.2981), SW4 (Pri 32769, MAC 83F1.2846.392F).
+- Kết nối: SW2 G0/1 ↔ SW1 G0/0; SW1 G0/1 ↔ SW3 G0/0; SW3 G0/1 ↔ SW4 G0/0; SW4 G0/1 ↔ SW2 G0/0.
+Trên SW3, cổng nào sẽ được chọn làm Root Port?
+A. G0/0 (hướng qua SW1), vì tổng root cost thấp hơn.
+B. G0/0 (hướng qua SW1), vì đồng cost (= 8) nhưng SW1 có Bridge ID nhỏ hơn SW4.
+C. G0/1 (hướng qua SW4), vì đồng cost (= 8) nhưng cổng G0/1 nằm gần SW4 hơn.
+D. G0/1 (hướng qua SW4), vì SW4 có địa chỉ MAC lớn hơn.
+
+Cau 111: [Day 20 - Spanning Tree Quiz 4] Tương tự mạng trên với SW2 là Root Bridge (Pri 12289), SW1 G0/0 và SW4 G0/1 là Root Port (đều có root cost = 4). Giữa SW1 và SW3 có 2 đường nối song song (cùng GigabitEthernet):
+- Liên kết 1: SW1 G0/1 ↔ SW3 G0/2
+- Liên kết 2: SW1 G0/2 ↔ SW3 G0/0
+(Ngoài ra SW3 G0/1 ↔ SW4 G0/0, và MAC SW1 014A... < MAC SW4 83F1...).
+Trên SW3, cổng nào được chọn làm Root Port?
+A. G0/0, vì số hiệu cổng cục bộ của SW3 (G0/0) nhỏ hơn G0/2.
+B. G0/2, vì số hiệu cổng của switch láng giềng (SW1 G0/1) nhỏ hơn SW1 G0/2.
+C. G0/1, vì đi qua SW4 ít xung đột hơn.
+D. Cả G0/0 và G0/2 đều là Root Port.
+
+Cau 112: [Day 20 - Spanning Tree Quiz 5] Cho sơ đồ 4 switch (tất cả đều có Priority 32769, các cổng đều là GigabitEthernet cost = 4):
+- MAC: SW1 014A.38F1.BA81 | SW2 193D.72DE.36E1 | SW3 014A.3821.2981 | SW4 83F1.2846.392F.
+- Kết nối: SW1 G0/2 ↔ SW2 G0/1; SW1 G0/0 ↔ SW2 G0/2; SW1 G0/1 ↔ SW3 G0/0; SW3 G0/1 ↔ SW4 G0/0; SW2 G0/0 ↔ SW4 G0/1.
+Root Bridge là switch nào và các cổng bị chặn (Non-Designated / Blocking - N) gồm những cổng nào?
+A. Root Bridge: SW3 | Các cổng Non-Designated (N): SW2 G0/0 và SW2 G0/1
+B. Root Bridge: SW1 | Các cổng Non-Designated (N): SW2 G0/0 và SW2 G0/2
+C. Root Bridge: SW3 | Các cổng Non-Designated (N): SW4 G0/1 và SW2 G0/2
+D. Root Bridge: SW3 | Các cổng Non-Designated (N): SW1 G0/2 và SW4 G0/0
+
+Cau 113: [Day 20 - Spanning Tree Quiz 6] Cho sơ đồ 4 switch:
+- SW1 (Pri 32769, MAC 014A.38F1.BA81), SW2 (Pri 32769, MAC 014A.3821.2981), SW3 (Pri 32769, MAC 193D.72DE.36E1), SW4 (Pri 20481, MAC 83F1.2846.392F).
+- Kết nối: SW1 Fa2/0 ↔ SW2 Fa1/0 (100M, cost 19); SW1 Fa1/0 ↔ SW2 Fa2/0 (100M, cost 19); SW1 G0/1 ↔ SW3 G0/0 (1G, cost 4); SW3 G0/1 ↔ SW4 G0/2 (1G, cost 4); SW2 G0/0 ↔ SW4 G0/0 (1G, cost 4); SW2 G0/1 ↔ SW4 G0/1 (1G, cost 4).
+Root Bridge là switch nào, Root Port của SW1 là cổng nào, và các cổng bị chặn (N) là những cổng nào?
+A. Root Bridge: SW4 | Root Port của SW1: Fa2/0 | Các cổng N: SW1 G0/1, SW2 G0/1
+B. Root Bridge: SW4 | Root Port của SW1: G0/1 | Các cổng N: SW1 Fa1/0, SW1 Fa2/0, SW2 G0/1
+C. Root Bridge: SW2 | Root Port của SW1: G0/1 | Các cổng N: SW1 Fa1/0, SW2 G0/0
+D. Root Bridge: SW4 | Root Port của SW1: G0/1 | Các cổng N: SW2 Fa1/0, SW2 Fa2/0, SW2 G0/0
+
+Cau 114: [Day 21 - Spanning Tree Quiz 7] Trong mạng đang chạy 2 VLAN là 10 và 20 (mặc định SW3 đang là Root Bridge cho cả hai VLAN). Hãy cấu hình SW1 làm primary root cho VLAN 10 và secondary root cho VLAN 20; đồng thời cấu hình SW2 làm primary root cho VLAN 20 và secondary root cho VLAN 10. Bộ lệnh nào đúng?
+A. SW1: spanning-tree vlan 10 root primary & spanning-tree vlan 20 root secondary
+SW2: spanning-tree vlan 20 root primary & spanning-tree vlan 10 root secondary
+B. SW1: spanning-tree vlan 10 primary root & spanning-tree vlan 20 secondary root
+SW2: spanning-tree vlan 20 primary root & spanning-tree vlan 10 secondary root
+C. SW1: spanning-tree vlan 10 priority primary & spanning-tree vlan 20 priority secondary
+SW2: spanning-tree vlan 20 priority primary & spanning-tree vlan 10 priority secondary
+D. SW1: spanning-tree root primary vlan 10 & spanning-tree root secondary vlan 20
+SW2: spanning-tree root primary vlan 20 & spanning-tree root secondary vlan 10
+
+Cau 115: [Day 21 - Spanning Tree Quiz 8] Bạn cắm một PC vào cổng switch nhưng phải mất khoảng nửa phút (30 giây) mới có thể kết nối vào mạng. HAI phương án nào có thể khắc phục vấn đề này để truy cập mạng nhanh hơn? (Chọn 2 đáp án, mỗi đáp án là một giải pháp hoàn chỉnh)
+A. Bật tính năng PortFast trên cổng switch nối tới PC.
+B. Giảm bộ đếm thời gian STP hello timer.
+C. Giảm bộ đếm thời gian STP forward delay timer.
+D. Giảm bộ đếm thời gian STP max age timer.
+
+Cau 116: [Day 21 - Spanning Tree Quiz 9] Bản bắt gói tin cho thấy một cổng switch có STP Port ID là 0x8002. Giá trị STP port priority (hệ thập phân) của cổng này là bao nhiêu?
+A. 80
+B. 32
+C. 128
+D. 224
+
+Cau 117: [Day 21 - Spanning Tree Quiz 10] Bạn muốn đảm bảo sẽ KHÔNG xảy ra vòng lặp Layer 2 nếu người dùng tự ý cắm thêm một switch vào một cổng truy cập (switchport) của switch. Tính năng tùy chọn nào của Spanning Tree giúp đạt được điều này?
+A. PortFast
+B. Loop Guard
+C. Root Guard
+D. BPDU Guard
+
+Cau 118: [Day 22 - RSTP Quiz 1] Cho mạng RSTP gồm 4 switch (tất cả đều có Pri 32769):
+- SW1 (MAC a.a.a) nối G0/0 ↔ SW2 G0/0 (SW2 MAC b.b.b), nối G0/1 ↔ SW3 G0/2 (SW3 MAC c.c.c).
+- SW2 nối G0/1 ↔ SW4 G0/1 (SW4 MAC d.d.d).
+- Dưới cùng có một Hub nối chung 3 cổng: SW3 G0/0, SW3 G0/1 và SW4 G0/0.
+Trong mạng RSTP này, vai trò (port role) của các cổng SW3 G0/0, SW3 G0/1 và SW4 G0/0 lần lượt là gì?
+A. SW3 G0/0: Designated | SW3 G0/1: Backup | SW4 G0/0: Alternate
+B. SW3 G0/0: Root | SW3 G0/1: Alternate | SW4 G0/0: Backup
+C. SW3 G0/0: Backup | SW3 G0/1: Designated | SW4 G0/0: Alternate
+D. SW3 G0/0: Designated | SW3 G0/1: Alternate | SW4 G0/0: Backup
+
+Cau 119: [Day 22 - RSTP Quiz 2] Những tính năng tùy chọn nào của chuẩn IEEE 802.1D (Classic STP) đã được tích hợp sẵn vào chuẩn IEEE 802.1w (RSTP) và giúp các cổng chuyển sang trạng thái forwarding một cách nhanh chóng? (Chọn 3 đáp án)
+A. Root Guard
+B. PortFast
+C. BPDU Guard
+D. UplinkFast
+E. BackboneFast
+F. Loop Guard
+G. RootFast
+
+Cau 120: [Day 22 - RSTP Quiz 3] Bạn muốn cấu hình một cổng edge port trong RSTP (802.1w) trên switch Cisco để các máy trạm nối vào có thể gửi lưu lượng qua mạng ngay lập tức. Bạn nên sử dụng lệnh nào?
+A. SW1(config-if)# spanning-tree link-type edge
+B. SW1(config-if)# spanning-tree mode edge
+C. SW1(config-if)# spanning-tree link-type portfast
+D. SW1(config-if)# spanning-tree portfast
+
+Cau 121: [Day 22 - RSTP Quiz 4] Cho sơ đồ mạng RSTP:
+- SW1 (Pri 4097, MAC 1.1.1) nối PC tại G0/0, nối SW2 G0/0 tại G0/0, nối song song tới SW3 (SW1 G0/2 ↔ SW3 G0/1 và SW1 G0/1 ↔ SW3 G0/2).
+- SW3 (Pri 8193, MAC 3.3.3) nối PC tại G0/3, nối SW4 G0/0 tại G0/0.
+- SW2 (Pri 32769, MAC 2.2.2) nối PC tại G0/3, và có 2 cổng G0/1, G0/2 cùng cắm vào một Hub nối tới SW4 G0/1.
+- SW4 (Pri 32769, MAC 4.4.4) nối PC tại G0/2.
+Nhận định nào sau đây mô tả ĐÚNG Root Bridge, vai trò cổng trên SW2/SW3/SW4 và loại liên kết (link type) của các kết nối?
+A. Root: SW1 | SW3 G0/2: Root, SW3 G0/1: Alternate | SW2 G0/1: Designated, SW2 G0/2: Backup | SW4 G0/1: Alternate | Các cổng nối PC: Edge (e); SW-SW trực tiếp: Point-to-point (p); qua Hub: Shared (s)
+B. Root: SW1 | SW3 G0/1: Root, SW3 G0/2: Backup | SW2 G0/1: Designated, SW2 G0/2: Alternate | SW4 G0/1: Backup | Tất cả các cổng đều là Point-to-point (p)
+C. Root: SW3 | SW1 G0/1: Root, SW3 G0/2: Designated | SW2 G0/2: Backup | SW4 G0/0: Alternate | Các cổng nối Hub là Edge (e)
+D. Root: SW1 | SW3 G0/2: Root, SW3 G0/1: Backup | SW2 G0/2: Backup | SW4 G0/1: Root | Các cổng nối PC là Shared (s)
+
+Cau 122: [Day 23 - Quiz 1] Những tổ hợp chế độ channel-group mode nào sau đây giữa hai switch sẽ hình thành nên một EtherChannel hoạt động được? (Chọn 3 đáp án)
+A. on - on
+B. passive - passive
+C. desirable - auto
+D. auto - auto
+E. active - desirable
+F. on - desirable
+G. active - active
+
+Cau 123: [Day 23 - Quiz 2] Trong kết quả lệnh show etherchannel summary, bạn thấy các cổng vật lý trong EtherChannel bạn vừa cấu hình có cờ (P) bên cạnh. Ký hiệu (P) này có nghĩa là gì?
+A. Các cổng đang ở chế độ LACP Passive.
+B. Các cổng đã được gộp thành công vào trong port-channel (bundled in port-channel).
+C. Các cổng đang tạm dừng chờ cấu hình EtherChannel ở switch bên kia.
+D. EtherChannel này là Layer 2 EtherChannel.
+
+Cau 124: [Day 23 - Quiz 3] Những thông số nào của các cổng thành viên (member interfaces) phải khớp nhau để tạo thành EtherChannel? (Chọn 2 đáp án)
+A. Interface ID (số hiệu cổng)
+B. Địa chỉ IP
+C. Tốc độ cổng (Interface speed)
+D. Chế độ switchport (access / trunk)
+
+Cau 125: [Day 24 - Quiz 1] R1 học được 4 tuyến đường tới cùng mạng đích 192.168.1.0/24 thông qua 4 giao thức định tuyến khác nhau: RIP, EIGRP, OSPF và IS-IS. Tuyến đường nào sẽ được đưa vào bảng định tuyến (routing table)?
+A. Chỉ tuyến RIP
+B. Chỉ tuyến EIGRP
+C. Chỉ tuyến OSPF
+D. Chỉ tuyến IS-IS
+E. Cả RIP và EIGRP vì đều là giao thức distance vector
+F. Cả OSPF và IS-IS vì đều là giao thức link state
+G. Cả 4 tuyến đều được đưa vào bảng định tuyến
+
+Cau 126: [Day 24 - Quiz 2] Loại giao thức định tuyến nào còn được mệnh danh là "định tuyến theo tin đồn" (routing by rumor)?
+A. Các giao thức Link state
+B. Các giao thức Path vector
+C. Các giao thức Distance vector
+D. Các giao thức Interior gateway (IGP)
+
+Cau 127: [Day 24 - Quiz 3] R1 học được 2 tuyến đường tới mạng 172.16.0.0/16 qua giao thức RIP: một tuyến qua next-hop 10.0.0.1 và tuyến kia qua 10.1.0.1. Cả hai tuyến đều có metric là 5 hop. Tuyến nào sẽ được đưa vào bảng định tuyến?
+A. Cả hai tuyến (Equal-Cost Multi-Path - ECMP)
+B. Chỉ tuyến qua 10.0.0.1
+C. Chỉ tuyến qua 10.1.0.1
+D. Không tuyến nào được thêm vì giá trị AD của RIP quá cao
+
+Cau 128: [Day 25 - Quiz 1] R1 và R2 cùng sử dụng giao thức RIP để chia sẻ thông tin định tuyến. R1 có một tuyến mặc định (default route) ra Internet và bạn muốn R1 quảng bá tuyến mặc định này sang cho R2. Bạn nên dùng lệnh nào?
+A. R1(config-router)# default-information originate
+B. R1(config-router)# network 203.0.113.0
+C. R2(config)# ip route 0.0.0.0 0.0.0.0 10.0.12.1
+D. R2(config-router)# default-information originate
+
+Cau 129: [Day 25 - Quiz 2] Cổng G1/0 của R1 có IP 172.20.20.17 và cổng G2/0 có IP 172.26.20.12. Lệnh network nào dưới đây sẽ kích hoạt EIGRP trên cả hai cổng giao tiếp này?
+A. R1(config-router)# network 128.0.0.0 127.255.255.255
+B. R1(config-router)# network 172.16.0.0 0.0.255.255
+C. R1(config-router)# network 172.20.0.0 0.0.127.255
+D. R1(config-router)# network 172.20.0.0 0.3.255.255
+
+Cau 130: [Day 25 - Quiz 3] Thứ tự ưu tiên đúng khi xác định EIGRP Router ID trên router Cisco là gì?
+A. IP cổng loopback cao nhất -> IP cổng vật lý cao nhất -> Cấu hình thủ công
+B. IP cổng vật lý cao nhất -> IP cổng loopback cao nhất -> Cấu hình thủ công
+C. Cấu hình thủ công -> IP cổng vật lý cao nhất -> IP cổng loopback cao nhất
+D. Cấu hình thủ công -> IP cổng loopback cao nhất -> IP cổng vật lý cao nhất
+
+Cau 131: [Day 26 - Quiz 1] Những phát biểu nào sau đây về OSPF là KHÔNG ĐÚNG? (Chọn 2 đáp án)
+A. Trong mạng OSPF đa vùng (multi-area), mọi vùng không phải backbone phải có một ABR nối với Area 0.
+B. Mạng OSPF đơn vùng (single-area) bắt buộc phải sử dụng Area 0.
+C. Hai router OSPF có Process ID khác nhau vẫn có thể trở thành láng giềng OSPF.
+D. Số hiệu OSPF area phải được chỉ định trong câu lệnh network.
+E. Một ASBR kết nối mạng OSPF nội bộ với các mạng bên ngoài miền OSPF.
+F. Số hiệu OSPF Process ID phải trùng với số hiệu Area.
+
+Cau 132: [Day 26 - Quiz 2] Bạn muốn kích hoạt OSPF trên cả hai cổng G0/1 và G0/2 của R1 chỉ bằng một câu lệnh duy nhất:
+- G0/1 IP: 10.0.12.1/28
+- G0/2 IP: 10.0.13.1/26
+Bạn nên sử dụng lệnh nào dưới đây trên R1?
+A. R1(config-router)# network 10.0.12.0 0.0.0.255 area 0
+B. R1(config-router)# network 10.0.12.0 0.0.0.254 area 0
+C. R1(config-router)# network 10.0.12.0 0.0.1.255 area 0
+D. R1(config-router)# network 10.0.8.0 0.0.3.255 area 0
+
+Cau 133: [Day 26 - Quiz 3] Cho mô hình mạng OSPF đa vùng:
+- Area 0 (Backbone): chứa 2 switch nối 1 router biên nối ra đám mây Internet, cùng với 3 router nằm ở ranh giới nối xuống các vùng:
+  - Router ranh giới 1 nằm giữa Area 0 và Area 1 (bên dưới Area 1 có thêm 3 router nội vùng).
+  - Router ranh giới 2 nằm giữa Area 0 và Area 2 (bên dưới Area 2 có thêm 2 router nội vùng).
+  - Router ranh giới 3 nằm giữa Area 0 và Area 3 (bên dưới Area 3 có thêm 3 router nội vùng).
+Số lượng Backbone router, ABR và ASBR trong mạng này lần lượt là bao nhiêu?
+A. Backbone router: 4 | ABR: 3 | ASBR: 1
+B. Backbone router: 1 | ABR: 3 | ASBR: 1
+C. Backbone router: 4 | ABR: 4 | ASBR: 0
+D. Backbone router: 3 | ABR: 3 | ASBR: 1
+
+Cau 134: [Day 26 - Quiz 4] Nhóm lệnh nào dưới đây sẽ biến R1 thành một OSPF ASBR (Autonomous System Boundary Router)?
+A. R1(config-router)# network 10.0.0.0 0.0.0.255 area 0
+R1(config-router)# network 10.0.1.0 0.0.0.255 area 1
+B. R1(config)# ip route 0.0.0.0 0.0.0.0 203.0.113.2
+R1(config)# router ospf 1
+R1(config-router)# default-information originate
+C. R1(config-router)# network 0.0.0.0 255.255.255.255 area 0
+D. R1(config-router)# default-route originate
+
+Cau 135: [Day 26 - Quiz 5] Lệnh nào dùng để cấu hình thủ công OSPF Router ID trên router Cisco?
+A. R1(config-router)# router-id 1.1.1.1
+B. R1(config-router)# ospf router-id 1.1.1.1
+C. R1(config)# interface loopback0 rồi ip address 1.1.1.1 255.255.255.255
+D. R1(config-router)# ospf router id 1.1.1.1
+
+Cau 136: [Day 27 - Quiz 1] Thứ tự đúng của 7 trạng thái thiết lập quan hệ láng giềng OSPF (OSPF neighbor states) từ lúc bắt đầu đến khi hoàn tất đồng bộ LSDB là gì?
+A. Down -> Init -> 2-Way -> Exstart -> Exchange -> Loading -> Full
+B. Down -> 2-Way -> Init -> Exstart -> Exchange -> Loading -> Full
+C. Down -> Init -> 2-Way -> Exchange -> Exstart -> Loading -> Full
+D. Init -> Down -> 2-Way -> Exstart -> Loading -> Exchange -> Full
+
+Cau 137: [Day 27 - Quiz 2] Phát biểu nào sau đây về giá trị OSPF default cost (với băng thông tham chiếu mặc định = 100 Mbps) là ĐÚNG?
+A. Mọi cổng giao tiếp đều có cùng giá trị cost.
+B. Cổng Ethernet (10 Mbps) và FastEthernet (100 Mbps) có cùng giá trị cost.
+C. Cổng FastEthernet (100 Mbps), Gigabit Ethernet (1 Gbps) và 10Gig Ethernet (10 Gbps) có cùng giá trị cost.
+D. Cổng Ethernet, FastEthernet, Gigabit Ethernet và 10Gig Ethernet đều có cùng giá trị cost.
+
+Cau 138: [Day 27 - Quiz 3] Trong trạng thái láng giềng OSPF nào thì vai trò Master và Slave được quyết định?
+A. Exstart
+B. 2-way
+C. Exchange
+D. Loading
+
+Cau 139: [Day 27 - Quiz 4] Lệnh nào dưới đây có thể dùng để khiến một cổng FastEthernet (100 Mbps) có giá trị OSPF cost = 100?
+A. R1(config-router)# auto-cost reference-bandwidth 100
+B. R1(config-router)# auto-cost reference-bandwidth 1000
+C. R1(config-router)# auto-cost reference-bandwidth 10000
+D. R1(config-router)# auto-cost reference-bandwidth 100000
+
+Cau 140: [Day 27 - Quiz 5] Giá trị mặc định của bộ đếm thời gian OSPF Hello / Dead timers trên kết nối Ethernet (mạng Broadcast) là bao nhiêu giây?
+A. Hello: 2, Dead: 20
+B. Hello: 10, Dead: 40
+C. Hello: 30, Dead: 120
+D. Hello: 60, Dead: 180
+
+Cau 141: [Day 28 - Quiz 1] Phương án nào nêu đúng một đặc điểm của kiểu mạng OSPF Point-to-Point khác biệt so với kiểu mạng OSPF Broadcast?
+A. Có tổ chức bầu chọn DR/BDR.
+B. Không tổ chức bầu chọn DR/BDR.
+C. Các router láng giềng được phát hiện tự động (dynamically discovered).
+D. Các router láng giềng không được phát hiện tự động.
+
+Cau 142: [Day 28 - Quiz 2] Trong một mạng OSPF Broadcast có 5 router kết nối cùng nhau, và R1 đang là DR trên cổng G0/0 của nó. R1 có bao nhiêu quan hệ kề FULL (FULL OSPF adjacencies) trên cổng đó?
+A. 1, chỉ với BDR.
+B. 2, với DR và BDR.
+C. 4, với tất cả các láng giềng.
+D. 5, với tất cả các router kết nối trên phân đoạn.
+
+Cau 143: [Day 28 - Quiz 3] Những điều kiện nào sau đây là bắt buộc để các router có thể trở thành láng giềng OSPF (OSPF neighbors)? (Chọn 2 đáp án)
+A. Bộ đếm thời gian Hello và Dead phải khớp nhau.
+B. Số hiệu OSPF Process ID phải khớp nhau.
+C. OSPF Router ID phải khớp nhau.
+D. Các cổng giao tiếp phải nằm trong cùng một Area.
+E. Các cổng giao tiếp phải nằm ở các Area khác nhau.
+F. Các cổng giao tiếp phải nằm ở các Subnet khác nhau.
+
+Cau 144: [Day 28 - Quiz 4] Loại gói OSPF LSA nào chỉ được tạo ra bởi DR của một mạng đa truy nhập (multi-access network) như kiểu mạng Broadcast?
+A. Type 1 (Router LSA)
+B. Type 2 (Network LSA)
+C. Type 3 (Summary LSA)
+D. Type 5 (AS External LSA)
+
+Cau 145: [Day 28 - Quiz 5] R1 đang nối vào một mạng OSPF Broadcast trên cổng G0/0. Hiện tại R4 là DR và R3 là BDR. Mọi router trên phân đoạn đang dùng OSPF priority mặc định (= 1). Bạn nhập lệnh ip ospf priority 100 trên cổng G0/0 của R1 để muốn biến R1 thành DR. Hai phát biểu nào sau đây là ĐÚNG ngay sau khi bạn thực hiện thay đổi này? (Chọn 2 đáp án)
+A. R1 trở thành DR ngay lập tức.
+B. R1 trở thành BDR ngay lập tức.
+C. R1 vẫn là DROther vì priority 100 chưa đủ cao.
+D. Nếu bạn chạy lệnh clear ip ospf process trên R4, R1 sẽ trở thành BDR.
+E. Nếu bạn chạy lệnh clear ip ospf process trên R4, R1 sẽ trở thành DR.
+F. Vai trò DR và BDR của mạng hiện không thay đổi.
+
+Cau 146: [Day 29 - Quiz 1] Địa chỉ nào dưới đây là địa chỉ MAC ảo (virtual MAC) hợp lệ của giao thức HSRP phiên bản 1 (v1)?
+A. 0000.0c9f.fa01
+B. 0000.0c07.0101
+C. 0000.0c9f.f001
+D. 0000.0c07.acab
+
+Cau 147: [Day 29 - Quiz 2] Địa chỉ nào dưới đây là địa chỉ MAC ảo (virtual MAC) hợp lệ của giao thức VRRP?
+A. 0000.5e00.010a
+B. 0007.b400.0101
+C. 0000.0c9f.ffff
+D. 0001.5e00.5e01
+
+Cau 148: [Day 29 - Quiz 3] Những vai trò (role) nào sau đây là hợp lệ đối với router trong giao thức VRRP? (Chọn 2 đáp án)
+A. active
+B. backup
+C. active virtual gateway
+D. master
+E. standby
+F. active virtual forwarder
+
+Cau 149: [Day 29 - Quiz 4] Khi router dự phòng (standby router) trong HSRP tiếp quản để trở thành active router mới, nó sẽ gửi loại thông điệp nào để các switch cập nhật bảng MAC? (Chọn đáp án đúng nhất)
+A. HSRP Hello
+B. Gratuitous ARP
+C. ARP Request
+D. ARP Reply
+
+Cau 150: [Day 29 - Quiz 5] Phát biểu nào dưới đây mô tả chính xác về giao thức HSRP? (Chọn đáp án đúng nhất)
+A. Cho phép cấu hình địa chỉ Default Gateway khác nhau trên từng thiết bị đầu cuối.
+B. Cho phép nhiều router cân bằng tải (load-balance) lưu lượng cho các host trong cùng một subnet.
+C. Cung cấp địa chỉ Default Gateway dự phòng cho các host trong cùng một subnet.
+D. Mỗi router tham gia chọn một địa chỉ IP ảo và MAC ảo riêng biệt.
+
+Cau 151: [Day 30 - Quiz 1] Số hiệu cổng (port number) nào sau đây thuộc dải Well-known ports theo quy định của IANA?
+A. 1010
+B. 2001
+C. 4023
+D. 65000
+
+Cau 152: [Day 30 - Quiz 2] Theo đặc tả của IANA, khi một host chọn ngẫu nhiên số hiệu cổng nguồn (source Layer 4 port) để mở kết nối, nó phải chọn từ dải nào?
+A. Well-known (0 – 1023)
+B. Registered (1024 – 49151)
+C. Ephemeral (49152 – 65535)
+D. Reserved
+
+Cau 153: [Day 30 - Quiz 3] Những tính năng nào sau đây là đặc trưng của TCP nhưng không có ở UDP? (Chọn 3 đáp án)
+A. Định địa chỉ tầng 4 (Layer 4 addressing)
+B. Khôi phục lỗi / truyền lại gói mất (Error recovery)
+C. Ghép kênh phiên làm việc (Session multiplexing)
+D. Kiểm soát luồng (Flow control)
+E. Đánh số thứ tự phân đoạn (Sequencing)
+
+Cau 154: [Day 30 - Quiz 4] Những giao thức Tầng Ứng dụng (Application Layer) nào sau đây sử dụng TCP để truyền thông tin cậy? (Chọn 3 đáp án)
+A. SMTP
+B. SNMP
+C. HTTPS
+D. DHCP
+E. Syslog
+F. SSH
+
+Cau 155: [Day 30 - Quiz 5] PC1 và SRV1 đang có một kết nối TCP hoạt động. SRV1 nhận được một TCP segment từ PC1 có giá trị Sequence number = 27. Giả sử TCP Window Size = 1, khi SRV1 gửi ACK xác nhận segment này, trường Acknowledgment number trong TCP header sẽ có giá trị là bao nhiêu?
+A. 26
+B. 27
+C. 28
+
+Cau 156: [Day 31 - Practice 1 - Mở rộng IPv6] Hãy mở rộng (expand) địa chỉ IPv6 rút gọn FE80::1010:2FC:0:9 về dạng đầy đủ 8 quartet (mỗi quartet 4 chữ số thập lục phân):
+A. FE80:0000:0000:1010:02FC:0000:0000:0009
+B. FE80:0000:0000:0000:1010:02FC:0000:0009
+C. FE80:0000:0000:0000:1010:2FC0:0000:0009
+D. FE80:0000:0000:0000:0000:1010:02FC:0009
+
+Cau 157: [Day 31 - Practice 2 - Tìm IPv6 Prefix (/56)] Xác định IPv6 Prefix (dạng rút gọn chuẩn) của địa chỉ host 300D:00F2:0B34:2100:0000:0000:1200:0001/56:
+A. 300D:F2:B34:21::/56
+B. 300D:F2:B34::/56
+C. 300D:F2:B34:2100::/56
+D. 300D:F2:B34:2000::/56
+
+Cau 158: [Day 31 - Practice 3 - Tìm IPv6 Prefix (/93)] Xác định IPv6 Prefix (dạng rút gọn chuẩn) của địa chỉ host 2001:0DB8:8B00:0001:FB89:017B:0020:0011/93:
+A. 2001:DB8:8B00:1:FB89:178::/93
+B. 2001:DB8:8B00:1:FB89:170::/93
+C. 2001:DB8:8B00:1:FB89:17B::/93
+D. 2001:DB8:8B00:1:FB89:17A::/93
+
+Cau 159: [Day 31 - Practice 4 - Tìm IPv6 Prefix (/62)] Xác định IPv6 Prefix (dạng rút gọn chuẩn) của địa chỉ host 2001:0DB8:0000:FEED:0DAD:018F:6001:0DA3/62:
+A. 2001:DB8:0:FEED::/62
+B. 2001:DB8:0:FEE0::/62
+C. 2001:DB8:0:FEEC::/62
+D. 2001:DB8:0:FEE8::/62
+
+Cau 160: [Day 31 - Quiz 1] Những địa chỉ nào dưới đây là địa chỉ IPv6 hợp lệ? (Chọn 3 đáp án)
+A. 2000:AB78:20:1BF:ED89::1
+B. FE80:0000:0000:0000:0002:0000:0000:FBE8
+C. AE89:2100:1AC:00G0::20F
+D. 2001:DB8:8B00:1000:2:BC0:D07:99:1
+E. 2001:0DB8::1000
+F. 2001::0002::0099
+
+Cau 161: [Day 31 - Quiz 2] Phương án nào dưới đây là dạng rút gọn đúng chuẩn của địa chỉ IPv6 sau?
+2001:0DB8:0101:0B23:BA89:0020:0AB0:00C1
+A. 2001:0DB8:0101:0B23:BA89:002:0AB:00C1
+B. 2001:DB8:101:B23:BA89:2:0AB:C1
+C. 21:DB8:11:B23:BA89:2:AB:C1
+D. 2001:DB8:101:B23:BA89:20:AB0:C1
+
+Cau 162: [Day 31 - Quiz 3] Câu lệnh nào phải được sử dụng để cho phép router thực hiện định tuyến IPv6 (IPv6 routing)?
+A. R1(config-if)# ipv6 unicast-routing
+B. R1(config)# ipv6 unicast-routing
+C. R1(config)# ipv6 routing
+D. R1(config-if)# ipv6 routing
+
+Cau 163: [Day 32 - Quiz 1] Cổng G0/1 của R1 có địa chỉ MAC là 0D2A.4FA3.00B1. Địa chỉ IPv6 của G0/1 sẽ là gì sau khi thực hiện câu lệnh:
+R1(config-if)# ipv6 address 2001:db8:0:1::/64 eui-64
+A. 2001:db8:0:1:0B2A:4FFF:FFA3:B1
+B. 2001:db8:0:1:C2A:4FFF:FEA3:B1
+C. 2001:db8:0:1:0F2A:4FFF:FFA3:B1
+D. 2001:db8:0:1:F2A:4FFF:FEA3:B1
+
+Cau 164: [Day 32 - Quiz 2] Trong địa chỉ IPv6 Unique Local (ULA) FD89:3B12:3794:0020:0000:0000:2347:0001/64, phần nào là Global ID (40 bit)?
+(Trong slide gốc, các phương án hiển thị bằng cách tô màu khác nhau trên cùng chuỗi địa chỉ; được mô tả lại bằng cụm ký tự được đánh dấu như bên dưới)
+A. Cụm FD89:3B12:3794 (48 bit đầu)
+B. Cụm 89:3B12:3794 (40 bit ngay sau tiền tố FD)
+C. Cụm 89:3B12:3794:00 (48 bit từ sau FD đến hết 00)
+D. Cụm 3B12:3794 (32 bit ở hai quartet thứ 2 và 3)
+
+Cau 165: [Day 32 - Quiz 3] R3 gửi một thông điệp IPv6 multicast tới tất cả các router khác trên cùng subnet cục bộ (local subnet). Địa chỉ IPv6 đích của thông điệp này là gì? (Chọn đáp án đúng nhất)
+A. FF01::1
+B. FF01::2
+C. FF02::1
+D. FF02::2
+
+Cau 166: [Day 32 - Quiz 4] Loại địa chỉ IPv6 nào được tự động cấu hình trên cổng giao tiếp khi sử dụng câu lệnh sau? (Chọn đáp án đúng nhất)
+R1(config-if)# ipv6 enable
+A. Unique local
+B. Node-local
+C. Link-local
+D. EUI-64
+
+Cau 167: [Day 32 - Quiz 5] Trong slide minh họa 4 mô hình truyền tin IPv6:
+- Hình 1: 1 máy gửi (đỏ) truyền đến đúng 1 máy gần nhất trong nhóm 3 máy nhận (xanh lá).
+- Hình 2: 1 máy gửi (đỏ) truyền đến tất cả 6 máy trong mạng (xanh lá).
+- Hình 3: 1 máy gửi (đỏ) truyền đến duy nhất 1 máy đích (xanh lá).
+- Hình 4: 1 máy gửi (đỏ) truyền đến cùng lúc một nhóm 3 máy nhận trong mạng (xanh lá).
+Thứ tự ghép đúng cho Hình 1, Hình 2, Hình 3, Hình 4 lần lượt là gì?
+A. 1 - Anycast, 2 - Broadcast, 3 - Unicast, 4 - Multicast
+B. 1 - Multicast, 2 - Broadcast, 3 - Unicast, 4 - Anycast
+C. 1 - Anycast, 2 - Multicast, 3 - Unicast, 4 - Broadcast
+D. 1 - Unicast, 2 - Broadcast, 3 - Anycast, 4 - Multicast
+
+Cau 168: [Day 33 - Quiz 1] R2 gửi một thông điệp cho R1 để báo cho R1 biết địa chỉ MAC trên cổng G0/0 của R2. R2 đang gửi loại thông điệp NDP nào cho R1?
+A. RA (Router Advertisement)
+B. NA (Neighbor Advertisement)
+C. RS (Router Solicitation)
+D. NS (Neighbor Solicitation)
+
+Cau 169: [Day 33 - Quiz 2] Bạn vừa cấu hình một địa chỉ IPv6 trên cổng G0/0 của R1. Cổng này sẽ gửi loại thông điệp nào để thực hiện DAD (Duplicate Address Detection)?
+A. RA (Router Advertisement)
+B. NA (Neighbor Advertisement)
+C. RS (Router Solicitation)
+D. NS (Neighbor Solicitation)
+
+Cau 170: [Day 33 - Quiz 3] R1 gửi một thông điệp RA (Router Advertisement) định kỳ tới các thiết bị trên local link để thông báo sự hiện diện của R1, prefix mạng, v.v. R1 gửi thông điệp đó tới địa chỉ IPv6 đích nào?
+A. FF01::1
+B. FF01::2
+C. FF02::1
+D. FF02::2
+
+Cau 171: [Day 33 - Quiz 4] Bạn cấu hình tuyến tĩnh IPv6 sau trên R1:
+R1(config)# ipv6 route 2001:db8:0:1::/64 g0/0 fe80::ef8:22ff:fe36:8502
+Tuyến tĩnh này thuộc những loại nào sau đây? (Chọn 2 đáp án)
+A. Fully specified (Chỉ định đầy đủ)
+B. Network (Tuyến mạng)
+C. Host (Tuyến host)
+D. Directly attached (Gắn trực tiếp)
+E. Recursive (Đệ quy)
+F. Default (Mặc định)
+
+Cau 172: [Day 33 - Quiz 5] Câu lệnh nào dưới đây cấu hình một tuyến tĩnh host đệ quy (recursive host route) trong IPv6?
+A. R1(config)# ipv6 route 2001:db8:1:1::/64 s0/0
+B. R1(config)# ipv6 route 2001:db8:1:1::1/128 g0/1 2001:db8::2
+C. R1(config)# ipv6 route 2001:db8:1:1::1/128 2001:db8::2
+D. R1(config)# ipv6 route 2001:db8:1:1::/64 2001:db8::2
+
+Cau 173: [Day 55 - Quiz 1] Khi sử dụng băng tần 2.4 GHz, nên chọn các kênh (channel) nào khi triển khai nhiều Access Point (AP) cạnh nhau để tránh nhiễu chồng lấn?
+A. 2, 6, 10
+B. 1, 6, 11
+C. 11, 12, 13
+D. Các kênh 2.4 GHz không chồng lấn lên nhau nên có thể chọn bất kỳ kênh nào.
+
+Cau 174: [Day 55 - Quiz 2] Nếu hệ thống mạng của một doanh nghiệp chủ yếu là mạng có dây (wired), vai trò chính của một Access Point (AP) trong mạng đó là gì?
+A. Kết nối các thiết bị không dây vào hệ thống mạng có dây.
+B. Quản lý tập trung toàn bộ các thiết bị không dây.
+C. Cung cấp thêm lớp bảo mật cho các client không dây.
+D. Tạo thêm các VLAN mới trong hệ thống mạng.
+
+Cau 175: [Day 55 - Quiz 3] Những dải tần số (band) nào sau đây thường được sử dụng phổ biến cho mạng LAN không dây (WLAN)? (Chọn 2 đáp án)
+A. 2.4 GHz
+B. 2.5 GHz
+C. 4.5 GHz
+D. 5 GHz
+
+Cau 176: [Day 55 - Quiz 4] Những phát biểu nào sau đây về một ESS (Extended Service Set) là đúng? (Chọn 2 đáp án)
+A. Mỗi BSS sử dụng một SSID duy nhất khác nhau.
+B. Mỗi BSS sử dụng một BSSID riêng biệt (duy nhất).
+C. Chuyển vùng (Roaming) có thể cung cấp kết nối liền mạch khi di chuyển giữa các AP.
+D. Mỗi BSS bắt buộc sử dụng cùng một kênh (channel).
+
+Cau 177: [Day 55 - Quiz 5] Phát biểu nào sau đây là KHÔNG đúng về một AP cung cấp đồng thời nhiều BSS?
+A. Mỗi BSS có thể sử dụng một SSID riêng biệt.
+B. Mỗi BSS dùng chung một BSSID giống nhau.
+C. Mỗi BSS được ánh xạ tới một VLAN riêng trên mạng có dây.
+D. AP nên được kết nối với switch qua cổng trunk.
+
+Cau 178: [Day 56 - Quiz 1] Thông điệp 802.11 Probe Request thuộc loại frame nào trong chuẩn 802.11?
+A. Data
+B. Control
+C. Management
+D. Beacon
+
+Cau 179: [Day 56 - Quiz 2] Những loại Access Point (AP) nào sau đây được quản lý tập trung (centrally managed)? (Chọn 2 đáp án)
+A. Autonomous AP
+B. WGB (Workgroup Bridge)
+C. Lightweight AP
+D. Cloud-based AP
+
+Cau 180: [Day 56 - Quiz 3] Loại Access Point (AP) nào sau đây sử dụng giao thức đường hầm CAPWAP?
+A. Autonomous AP
+B. WGB
+C. Lightweight AP
+D. Cloud-based AP
+
+Cau 181: [Day 56 - Quiz 4] Những chế độ hoạt động (mode) nào của Lightweight AP vẫn phát sóng BSS phục vụ kết nối cho các client? (Chọn 2 đáp án)
+A. Local
+B. Sniffer
+C. FlexConnect
+D. Rogue Detector
+
+Cau 182: [Day 56 - Quiz 5] Mô hình triển khai WLC (Wireless LAN Controller) nào hỗ trợ số lượng AP nhiều nhất?
+A. Embedded
+B. Cloud-based
+C. Mobility Express
+D. Unified
+
+Cau 183: [Day 57 - Quiz 1] Thuật toán GMAC (trong bộ GCMP của WPA3) cung cấp chức năng gì cho kết nối không dây bảo mật?
+A. Mã hóa dữ liệu (Encryption)
+B. Kiểm tra toàn vẹn thông điệp (MIC - Message Integrity Code)
+C. Xác thực người dùng (Authentication)
+D. Cấp quyền (Authorization)
+
+Cau 184: [Day 57 - Quiz 2] Những thành phần nào sau đây thuộc kiến trúc xác thực 802.1X? (Chọn 3 đáp án)
+A. Supplicant
+B. Verifier
+C. Authentication host
+D. Authenticator
+E. Authentication server
+
+Cau 185: [Day 57 - Quiz 3] Phương thức mã hóa và kiểm tra toàn vẹn (encryption/integrity) nào sau đây được đánh giá là bảo mật nhất?
+A. WEP
+B. TKIP
+C. GCMP
+D. CCMP
+
+Cau 186: [Day 57 - Quiz 4] Phương thức EAP nào sử dụng mã hóa AES sau đây bắt buộc phải có chứng chỉ số (certificate) cài đặt trên cả Supplicant lẫn Authentication Server (AS)?
+A. EAP-FAST
+B. LEAP
+C. PEAP
+D. EAP-TLS
+
+Cau 187: [Day 57 - Quiz 5] Tính năng bảo mật nào của WPA3 bảo vệ quá trình bắt tay 4 bước (four-way handshake) khi sử dụng chế độ xác thực cá nhân (Personal mode / PSK)?
+A. SAE (Simultaneous Authentication of Equals)
+B. Forward secrecy
+C. AES
+D. PMF (Protected Management Frames)
+
+Cau 188: [Day 58 - Quiz 1] Cổng vật lý nào trên Cisco WLC được sử dụng để kết nối với một WLC khác nhằm tạo cặp High Availability (HA pair)?
+A. Distribution system port
+B. Redundancy port
+C. High Availability port
+D. Service port
+
+Cau 189: [Day 58 - Quiz 2] Loại interface ảo nào trên Cisco WLC thực hiện ánh xạ một WLAN tới một VLAN?
+A. Dynamic interface
+B. Virtual interface
+C. Distribution system interface
+D. Service port interface
+
+Cau 190: [Day 58 - Quiz 3] Phương thức nào dưới đây là một hình thức xác thực tầng 3 (Layer 3 authentication)?
+A. 802.1X
+B. WPA/WPA2
+C. Static WEP
+D. Web Authentication
+
+Cau 191: [Day 58 - Quiz 4] Cấu hình QoS profile nào trên WLC nên được chọn cho lưu lượng video (video traffic)?
+A. Platinum
+B. Gold
+C. Silver
+D. Bronze
+
+Cau 192: [Day 58 - Quiz 5] Loại cổng nào trên Cisco WLC có thể gộp thành LAG (Link Aggregation Group) để truyền lưu lượng dữ liệu chuẩn (standard data traffic)?
+A. LAG port
+B. Distribution system port
+C. Service port
+D. Console port
+
+DAP AN
+1. C
+2. A
+3. C
+4. D
+5. C
+6. A
+7. C
+8. B
+9. A
+10. A
+11. B
+12. C
+13. A
+14. D
+15. C
+16. A
+17. C
+18. A
+19. C
+20. B
+21. A
+22. D
+23. B
+24. C
+25. A
+26. B
+27. A
+28. C
+29. A
+30. D
+31. A
+32. B
+33. C
+34. D
+35. A
+36. A
+37. B
+38. C
+39. D
+40. A
+41. B
+42. A
+43. C
+44. D
+45. B
+46. B
+47. A
+48. A
+49. D
+50. B
+51. D
+52. A
+53. B
+54. A
+55. B
+56. B
+57. A
+58. C
+59. D
+60. C
+61. C
+62. B
+63. B,C
+64. A
+65. C
+66. A
+67. C
+68. A
+69. D
+70. D
+71. C
+72. B
+73. A
+74. D
+75. C
+76. B
+77. C
+78. B
+79. A
+80. B
+81. C
+82. B
+83. B
+84. A
+85. D
+86. B
+87. B
+88. B
+89. A
+90. A
+91. A
+92. B
+93. C
+94. B
+95. B
+96. C
+97. D
+98. B
+99. C
+100. B
+101. A
+102. B,C
+103. A,D
+104. A
+105. B
+106. A
+107. A,C
+108. C
+109. D
+110. B
+111. B
+112. A
+113. B
+114. A
+115. A,C
+116. C
+117. D
+118. A
+119. B,D,E
+120. D
+121. A
+122. A,C,G
+123. B
+124. C,D
+125. B
+126. C
+127. A
+128. A
+129. A
+130. D
+131. B,F
+132. C
+133. A
+134. B
+135. A
+136. A
+137. C
+138. A
+139. C
+140. B
+141. B
+142. C
+143. A,D
+144. B
+145. D,F
+146. D
+147. A
+148. B,D
+149. B
+150. C
+151. A
+152. C
+153. B,D,E
+154. A,C,F
+155. C
+156. B
+157. C
+158. A
+159. C
+160. A,B,E
+161. D
+162. B
+163. D
+164. B
+165. D
+166. C
+167. A
+168. B
+169. D
+170. C
+171. A,B
+172. C
+173. B
+174. A
+175. A,D
+176. B,C
+177. B
+178. C
+179. C,D
+180. C
+181. A,C
+182. D
+183. B
+184. A,D,E
+185. C
+186. D
+187. A
+188. B
+189. A
+190. D
+191. B
+192. B
